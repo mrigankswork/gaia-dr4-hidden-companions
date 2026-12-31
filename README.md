@@ -16,6 +16,12 @@ The most interesting star is **TOI-6618**, a TESS planet candidate with a 35.8 d
 
 ![Predictions and measurements for 16 of the 18 stars](figures/batch2_test.png)
 
+## Two planets with the same mass, built differently: HD 108236
+
+HD 108236 is a bright, Sun-like star with five known planets. Public velocities from three telescopes give its two inner planets the same mass, **4.7 ± 0.4 and 4.8 ± 0.6 Earths**. One is as dense as rock. The other is a third wider, so it must hold a hydrogen layer or a lot of water. Rough masses had been published before; these are the first above 5 sigma that we could find. One of our five rules was badly designed and failed, and [hd108236/](hd108236/) explains it.
+
+![Velocities and sizes of HD 108236 b and c](figures/hd108236.png)
+
 ## A "warm Jupiter" with the wrong period: TIC 250367029
 
 TIC 250367029 is on the TESS list as a warm Jupiter with a 22.31 day period. Public HARPS spectra show that the period is **27.2682 days** and that the companion weighs **0.085 ± 0.005 Suns (88 ± 5 Jupiters)**: a star near the lowest possible mass, or just possibly a brown dwarf. The velocities alone told us when the dips should fall, and TESS shows them there in 2019, 2021, 2023 and 2026. This came out of a third test with predictions posted first. All three predictions failed, and [test3/RESULTS.md](test3/RESULTS.md) reports that too.
