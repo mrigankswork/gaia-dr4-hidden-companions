@@ -12,7 +12,7 @@ This is a data release from 31 December 2026, extended on 1 January 2027. No pro
 
 On 1 January 2027 we repeated the test on every star that met fixed criteria. We pushed the predictions to this repository and only then downloaded the spectra. By the rules we had posted, **10 predictions were confirmed, 7 were refuted and 1 could not be tested**. A second AI model measured the same 128 spectra without seeing a prediction and got 14 confirmed, 3 refuted and 1 undecided. [batch2/RESULTS.md](batch2/RESULTS.md) has every star, the failures and the reasons the two scores differ.
 
-The most interesting star is **TOI-6618**, a TESS planet candidate with a 35.8 day period. Its companion weighs **38.8 ± 3.6 Jupiters**, so it is most likely a brown dwarf: too heavy for a planet and too light for a star. The ESO spectra alone and Gaia alone give the same mass. Munim Technologies had listed an unverified Gaia-only fit of 46 ± 12 Jupiters in December 2026. The ground velocities confirm it and narrow the mass.
+The most interesting star is **TOI-6618**, a TESS planet candidate with a 35.8 day period. Its companion weighs **38.8 ± 3.6 Jupiters**, so it is most likely a brown dwarf: too heavy for a planet and too light for a star. The ESO spectra alone and Gaia alone give the same mass. In December 2026 Munim Technologies had listed an unverified Gaia-only fit of 46 ± 12 Jupiters, and Semedo an upper limit of 78. The ground velocities confirm it and narrow the mass.
 
 ![Predictions and measurements for 16 of the 18 stars](figures/batch2_test.png)
 
