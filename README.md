@@ -16,6 +16,10 @@ The most interesting star is **TOI-6618**, a TESS planet candidate with a 35.8 d
 
 ![Predictions and measurements for 16 of the 18 stars](figures/batch2_test.png)
 
+## A planet weighed: TOI-1036 b
+
+TOI-1036 b was a validated planet without a published mass. Public HARPS velocities give **28.6 ± 2.7 Earths**, and a density close to Saturn's. [toi-1036b/](toi-1036b/) has the data, the fit and the checks.
+
 ## Results for the first three stars
 
 | | TIC 63940954 | TIC 165795955 | TIC 199735531 |
