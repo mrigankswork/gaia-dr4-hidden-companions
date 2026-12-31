@@ -1,0 +1,97 @@
+# A planet candidate that is far too heavy to be a planet
+
+TIC 63940954 dims by 1% every 15.48 days. In 2026 it was published as a high-probability planet. The star's own motion shows that the object crossing it weighs **0.085 ± 0.003 Suns (89 ± 3 Jupiters)**. That is most likely a very small star, close to the lowest mass a star can have (about 0.075 to 0.080 Suns). There is a 6% chance that it is below 0.080 Suns, where a brown dwarf becomes possible.
+
+We predicted the star's velocity on 14 nights from Gaia DR4 and TESS alone, wrote the predictions down, and only then downloaded public ESO spectra from those nights. All 14 measured velocities fell inside the predicted 68% range.
+
+![Dips and velocities of TIC 63940954](figures/prediction_test.png)
+
+This is a data release from 31 December 2026. No professional astronomer has checked it yet.
+
+## Results
+
+| | TIC 63940954 | TIC 165795955 | TIC 199735531 |
+|---|---|---|---|
+| Period (days) | 15.478645 ± 0.000017 | 79.3434 ± 0.0011 | 31.308685 ± 0.000044 |
+| Companion mass (Suns) | **0.085 ± 0.003** | **0.091 ± 0.008** | **0.119 ± 0.007** |
+| Companion mass (Jupiters) | 89 ± 3 | 95 ± 8 | 125 ± 7 |
+| Companion radius (Suns) | 0.106 ± 0.004 | 0.111 ± 0.005 | uncertain (grazing) |
+| Eccentricity | 0.280 ± 0.008 | 0.47 ± 0.02 | 0.55 ± 0.03 |
+| Star's velocity swing K (km/s) | 6.85 ± 0.06 | 4.86 ± 0.37 | 8.59 ± 0.50 |
+| Chance it is below 0.080 Suns | 6% | 9% | under 0.1% |
+| Ground velocities | 14 nights (ESO) | 8 visits (APOGEE), 1 night (LAMOST) | 6 nights (ESO) |
+| Predicted before looking? | yes: 14 of 14 in the 68% range | no | yes: 1 of 6 in the 68% range, 6 of 6 in the 95% range |
+
+A 13 Jupiter-mass object, the usual upper limit for a planet, would swing TIC 63940954 by about 1 km/s. We measure 6.85 km/s.
+
+![All three stars](figures/three_companions.png)
+
+## What is new, and what is not
+
+- **TIC 63940954.** New: the orbit, the mass, and that it is not a planet. Not new: the dips. [Salinas et al. (2025)](https://arxiv.org/abs/2502.07542) and [Lafarga et al. (2026, RAVEN)](https://arxiv.org/abs/2603.22597) listed it as a planet candidate. Professional teams took these spectra in 2016 (as HATS545-003) and 2021 and may well know the answer. We found no published result.
+- **TIC 165795955.** [Arhan Canli](https://github.com/arhancanli/quantavane-astronomy-records) listed it on 23 December 2026 as a possible star or brown dwarf, 0.057 to 0.141 Suns. We found it separately. New here: ground velocities confirm the orbit and fix the mass to 9%.
+- **TIC 199735531.** [David Jütte](https://doi.org/10.5281/zenodo.25717366) listed it on 30 December 2026 as probable eclipsing stars with a 31.3086 day period, correcting the published 31.256 days. We found it separately. New here: the eccentric orbit and the mass.
+
+We searched arXiv, Zenodo, GitHub, Skydex, VSX, ExoFOP with its observing notes, and the lists by others named under Credits. SIMBAD and VizieR did not answer that day, and Zenodo would not serve two lists ([Stasiulis](https://doi.org/10.5281/zenodo.25652003) and [Rybkin](https://doi.org/10.5281/zenodo.25733863)). An older mention in any of these is possible. If you know of one, please open an issue.
+
+## How it was found
+
+1. We took dip signals from public TESS candidate lists and downloaded Gaia DR4 velocities, visit by visit, for their stars.
+2. For each signal we held the period and dip time fixed and asked whether the velocities follow an orbit that crosses in front of the star at that moment. Eccentric orbits were allowed.
+3. We repeated the fit at four wrong periods per signal, 30,552 fits in all, to see how often chance does as well. The threshold was set at 1 in 1,000.
+
+The scan tested 7,638 signals on 7,020 stars and detected orbits on 108 stars. Twenty of them are known objects that it recovered without being told, such as TOI-2119 b and WASP-30 b. TIC 63940954 is the only companion below 0.1 Suns that we found in nobody else's list and that passed every later check.
+
+## Limits
+
+- The masses assume one normal star that hosts the dips. For TIC 63940954 the TESS images are consistent with the target, its brightest neighbour is far too faint to cause the dip, and we see no compelling sign that the ESO line shapes follow the velocity. A faint unresolved third star is still possible. It is the main way this result could be wrong.
+- The ESO spectra alone do not single out the 15.48 day period: 15.62 days fits about as well. Dips, Gaia and ESO together do.
+- The mass error comes mostly from the mass of the bright star, taken from Gaia (1.07 ± 0.055 Suns). For the companion to be at 0.075 Suns the bright star would have to be 0.89 Suns.
+- For TIC 199735531 the ESO spectra are faint, only two TESS images fall inside a dip, and a red neighbour lies 44″ away. Gaia alone gives 0.096 ± 0.013 Suns and both together give 0.119 ± 0.007.
+- For TIC 165795955 no ground velocity falls near closest approach, where the star moves fastest, and the dip shape and the Gaia-only orbit disagree mildly about the star's density. One spectrum near closest approach would be the best next test.
+
+## Check it yourself
+
+```
+pip install numpy scipy astropy matplotlib
+python3 code/check_eso.py      # predictions against ESO spectra, final masses (10 s)
+python3 code/check_ground.py   # the same for TIC 165795955 with APOGEE and LAMOST (2 s)
+python3 code/check_three.py    # what Gaia alone says, with shuffle tests (5 s)
+python3 code/predict_eso.py /tmp/p.csv && shasum -a 256 /tmp/p.csv   # remake the predictions
+python3 code/measure_eso.py    # download the 20 spectra (60 MB) and measure them again (2 min)
+python3 code/figure.py         # both figures
+```
+
+The Gaia-only masses differ a little between `check_three.py` and `check_eso.py` (0.085 and 0.088 Suns for TIC 63940954). The first averages over all orbits on a grid and the second fits the single best orbit. Both agree within their errors, and the adopted masses come from `check_eso.py` and `check_ground.py`.
+
+`code/fetch_velocities.py` and `code/scan.py` repeat the scan. [RULES.md](RULES.md) has the rules written before each test, and our mistakes.
+
+A second AI model measured the same spectra and light curves without seeing our numbers. From the ESO spectra it got 0.086 ± 0.003 and 0.122 ± 0.006 Suns. Its reports are in [independent-check/](independent-check/).
+
+## Tables
+
+| File | Content |
+|---|---|
+| `tables/three_companions.csv` | all numbers for the three stars |
+| `tables/scan_results.csv` | every signal tested, with its score, its wrong-period score and other lists that name the star |
+| `tables/stellar_companions_187.csv` | 187 planet candidates whose period matches a Gaia orbit with a star-sized companion; other lists name 143 of them |
+| `tables/no_stellar_companion_878_signals.csv` | 878 signals on 859 stars where Gaia shows no sign of a star-sized companion on a circular orbit |
+| `tables/eclipsing_stars_27_checked.csv` | TESS image checks of 27 of the 187; 19 dips confirmed on the target |
+
+Read these with care:
+
+- `also_listed_by` means the star appears in that list. It does not say who was first.
+- The 187 are matches by period. In 17 of them the dips do not fall at either crossing time, and 23 carry a quality flag. Both are marked in the table.
+- The 878 passed a screening test that assumes a circular orbit. An eccentric or blended companion could still hide there.
+
+## Credits
+
+Work by Mrigank ([@mrigankswork](https://github.com/mrigankswork)), done with AI models from Anthropic (Claude) and OpenAI (GPT).
+
+- Based on observations collected at the European Southern Observatory under ESO programmes 098.A-9019(A), 098.A-9006(A), 098.C-0292(A), 0105.A-9001(A), 0107.A-9003(A), 0108.A-9003(A) and 114.27TE.001, obtained from the [ESO Science Archive Facility](https://archive.eso.org).
+- This work uses data from the ESA mission [Gaia](https://www.cosmos.esa.int/gaia), processed by the Gaia Data Processing and Analysis Consortium (DPAC), and from the NASA mission [TESS](https://archive.stsci.edu/tess/), obtained from MAST.
+- Velocities for TIC 165795955 come from [SDSS/APOGEE](https://www.sdss.org) and [LAMOST](https://www.lamost.org). Candidate pages come from [ExoFOP](https://exofop.ipac.caltech.edu/tess/).
+- The line mask `code/G2.mas` is from the [CERES pipeline](https://github.com/rabrahm/ceres) (Brahm et al. 2017, MIT licence).
+- Lists by others that we checked: [Binnenfeld et al.](https://arxiv.org/abs/2612.27380), [Stinga](https://doi.org/10.5281/zenodo.24857120), [Mukhanov](https://doi.org/10.5281/zenodo.24874719), [Badul](https://doi.org/10.5281/zenodo.24969300), [Daniel](https://doi.org/10.5281/zenodo.25209740), [van Dam](https://doi.org/10.5281/zenodo.25300369), [Kapsoulis](https://doi.org/10.5281/zenodo.25305275), [Semedo](https://doi.org/10.5281/zenodo.25358425), [MVFA](https://doi.org/10.5281/zenodo.25390997), [Reckling](https://doi.org/10.5281/zenodo.25622737), [Gilmore](https://doi.org/10.5281/zenodo.25683835), [Jütte](https://doi.org/10.5281/zenodo.25717366), [Canli](https://github.com/arhancanli/quantavane-astronomy-records), [Munim Technologies](https://github.com/munimtechnologies/gaia-orbit-transits), [Eclipses by Appointment](https://github.com/Snowstar38/eclipses-by-appointment), [transit-trials](https://github.com/derek/transit-trials), [Skydex](https://skydex.org). The tables name the list on every row that matches.
+
+Code: MIT. Our text, figures and results: CC BY 4.0. Data from others keep their own terms (see `LICENSE`).

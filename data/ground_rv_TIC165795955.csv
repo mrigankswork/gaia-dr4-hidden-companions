@@ -1,0 +1,10 @@
+bjd_tdb,velocity_km_s,error_km_s,survey,source
+2458130.7772,28.11454,0.0351,APOGEE,SDSS DR20 mwm_apogee_allvisit; error = larger of e_v_rel and the DR17/DR19 cross-correlation error
+2458138.7085,28.27933,0.0358,APOGEE,SDSS DR20 mwm_apogee_allvisit; error = larger of e_v_rel and the DR17/DR19 cross-correlation error
+2458142.692,28.20211,0.0373,APOGEE,SDSS DR20 mwm_apogee_allvisit; error = larger of e_v_rel and the DR17/DR19 cross-correlation error
+2458143.8754,28.2404,0.0375,APOGEE,SDSS DR20 mwm_apogee_allvisit; error = larger of e_v_rel and the DR17/DR19 cross-correlation error
+2459166.9151,28.89322,0.6606,APOGEE,SDSS DR20 mwm_apogee_allvisit; error = larger of e_v_rel and the DR17/DR19 cross-correlation error
+2459167.9028,28.20864,0.1388,APOGEE,SDSS DR20 mwm_apogee_allvisit; error = larger of e_v_rel and the DR17/DR19 cross-correlation error
+2459232.7176,27.05386,0.1149,APOGEE,SDSS DR20 mwm_apogee_allvisit; error = larger of e_v_rel and the DR17/DR19 cross-correlation error
+2459253.6618,28.19946,0.0978,APOGEE,SDSS DR20 mwm_apogee_allvisit; error = larger of e_v_rel and the DR17/DR19 cross-correlation error
+2458826.39,24.2,1.0,LAMOST MRS,"LAMOST DR10 MRS coadd, rv_br0 24.20 +- 0.87; error rounded up"

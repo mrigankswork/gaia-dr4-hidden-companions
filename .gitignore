@@ -1,0 +1,5 @@
+__pycache__/
+spectra/
+velocities/
+velocities_tmp/
+.DS_Store
