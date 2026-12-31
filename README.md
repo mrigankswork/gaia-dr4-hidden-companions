@@ -32,7 +32,7 @@ A 13 Jupiter-mass object, the usual upper limit for a planet, would swing TIC 63
 - **TIC 165795955.** [Arhan Canli](https://github.com/arhancanli/quantavane-astronomy-records) listed it on 23 December 2026 as a possible star or brown dwarf, 0.057 to 0.141 Suns. We found it separately. New here: ground velocities confirm the orbit and fix the mass to 9%.
 - **TIC 199735531.** [David Jütte](https://doi.org/10.5281/zenodo.25717366) listed it on 30 December 2026 as probable eclipsing stars with a 31.3086 day period, correcting the published 31.256 days. We found it separately. New here: the eccentric orbit and the mass.
 
-We searched arXiv, Zenodo, GitHub, Skydex, VSX, ExoFOP with its observing notes, and the lists by others named under Credits. SIMBAD and VizieR did not answer that day, and Zenodo would not serve two lists ([Stasiulis](https://doi.org/10.5281/zenodo.25652003) and [Rybkin](https://doi.org/10.5281/zenodo.25733863)). An older mention in any of these is possible. If you know of one, please open an issue.
+We searched arXiv, Zenodo, GitHub, Skydex, VSX, SIMBAD, ExoFOP with its observing notes, and the lists by others named under Credits. SIMBAD has no entry for TIC 63940954 or TIC 199735531, and lists TIC 165795955 as a plain star. VizieR did not answer that day, and Zenodo would not serve two lists ([Stasiulis](https://doi.org/10.5281/zenodo.25652003) and [Rybkin](https://doi.org/10.5281/zenodo.25733863)). An older mention in any of these is possible. If you know of one, please open an issue.
 
 ## How it was found
 
