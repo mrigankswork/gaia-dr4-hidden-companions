@@ -42,6 +42,23 @@ We searched arXiv, Zenodo, GitHub, Skydex, VSX, SIMBAD, ExoFOP with its observin
 
 The scan tested 7,638 signals on 7,020 stars and detected orbits on 108 stars. Twenty of them are known objects that it recovered without being told, such as TOI-2119 b and WASP-30 b. TIC 63940954 is the only companion below 0.1 Suns that we found in nobody else's list and that passed every later check.
 
+## How small a companion the scan can see
+
+We added 6,000 made-up orbits to real Gaia velocities and ran them through the same scan. The rules for this test were written before it ran (see [RULES.md](RULES.md)).
+
+![Share of made-up companions found, by mass and brightness](figures/sensitivity.png)
+
+| Star brightness (Gaia G) | 13 to 25 Jupiters | 40 to 60 | 80 to 100 | 140 to 200 |
+|---|---|---|---|---|
+| Brighter than 12 | 32% | 66% | 73% | 71% |
+| 12 to 13 | 5% | 38% | 54% | 76% |
+| Fainter than 13 | 0% | 15% | 26% | 50% |
+
+- **False alarms:** 1 in 6,000 of the same stars passed with nothing added.
+- **Masses:** for the orbits it finds, the fitted mass is typically within 10% of the true one.
+- **Why it levels off near 70%:** about a quarter of the stars have velocities that scatter more than their stated errors, and our rules reject those.
+- **What a non-detection means:** the 7,530 signals without a detection are only a limit at the rates above. They do not show that a companion is absent.
+
 ## Limits
 
 - The masses assume one normal star that hosts the dips. For TIC 63940954 the TESS images are consistent with the target, its brightest neighbour is far too faint to cause the dip, and we see no compelling sign that the ESO line shapes follow the velocity. A faint unresolved third star is still possible. It is the main way this result could be wrong.
@@ -59,12 +76,12 @@ python3 code/check_ground.py   # the same for TIC 165795955 with APOGEE and LAMO
 python3 code/check_three.py    # what Gaia alone says, with shuffle tests (5 s)
 python3 code/predict_eso.py /tmp/p.csv && shasum -a 256 /tmp/p.csv   # remake the predictions
 python3 code/measure_eso.py    # download the 20 spectra (60 MB) and measure them again (2 min)
-python3 code/figure.py         # both figures
+python3 code/figure.py         # all figures
 ```
 
 The Gaia-only masses differ a little between `check_three.py` and `check_eso.py` (0.085 and 0.088 Suns for TIC 63940954). The first averages over all orbits on a grid and the second fits the single best orbit. Both agree within their errors, and the adopted masses come from `check_eso.py` and `check_ground.py`.
 
-`code/fetch_velocities.py` and `code/scan.py` repeat the scan. [RULES.md](RULES.md) has the rules written before each test, and our mistakes.
+`code/fetch_velocities.py` and `code/scan.py` repeat the scan, and `code/inject.py` repeats the test with made-up orbits (30 s). [RULES.md](RULES.md) has the rules written before each test, and our mistakes.
 
 A second AI model measured the same spectra and light curves without seeing our numbers. From the ESO spectra it got 0.086 ± 0.003 and 0.122 ± 0.006 Suns. Its reports are in [independent-check/](independent-check/).
 
@@ -74,6 +91,7 @@ A second AI model measured the same spectra and light curves without seeing our 
 |---|---|
 | `tables/three_companions.csv` | all numbers for the three stars |
 | `tables/scan_results.csv` | every signal tested, with its score, its wrong-period score and other lists that name the star |
+| `tables/injections.csv` | the 6,000 made-up orbits, what was added and what was found |
 | `tables/stellar_companions_187.csv` | 187 planet candidates whose period matches a Gaia orbit with a star-sized companion; other lists name 143 of them |
 | `tables/no_stellar_companion_878_signals.csv` | 878 signals on 859 stars where Gaia shows no sign of a star-sized companion on a circular orbit |
 | `tables/eclipsing_stars_27_checked.csv` | TESS image checks of 27 of the 187; 19 dips confirmed on the target |

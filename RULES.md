@@ -13,6 +13,13 @@
 - `data/eso_predictions.csv` holds the velocity that Gaia and TESS alone predict for every night. Its SHA-256 is `c70e0af1cf5d5acaa93ee32e49acd90b6302dc021786eac83c58a4c77420a7c3`, made on 31 December 2026 at 17:41 UTC. The time is our own record; no outside service stamped it. `code/predict_eso.py` remakes the file with the same hash.
 - The 14 predictions for TIC 63940954 come from one orbit, so they are not 14 independent tests. The reordering test in `check_eso.py` (0 of 100,000) is the better measure.
 
+**The injection test** (written 31 December 2026 at 18:21 UTC, after the scan and before the test was run)
+
+- 6,000 made-up orbits are added to real Gaia velocities of stars where the scan found nothing. The star's own velocities are first shuffled over its visit times.
+- Companion masses are log-uniform from 8 to 300 Jupiters, eccentricities uniform from 0 to 0.6. Period, dip time, visits and errors are the real ones.
+- An orbit counts as found only if it passes the scan's own rules at the scan's own threshold (34.1). Results are reported by mass and by brightness, whatever they are.
+- The same shuffled stars with nothing added measure the false alarm rate separately.
+
 **Changes and mistakes**
 
 - The scan was first run on part of the stars and repeated as more velocities arrived. The numbers here are from the final run. Of the TESS and community candidates outside the first list, only stars whose Gaia velocities scatter more than expected (p < 0.01) were scanned, so the tables cannot give rates.

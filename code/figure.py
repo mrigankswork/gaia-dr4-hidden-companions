@@ -25,3 +25,12 @@ g,m,o=orbit(t,P,T0,e,w,K0,ax[1],True); note(ax[1],f'Band: predicted from {g} Gai
 fig,ax=plt.subplots(2,3,figsize=(13,7.4),facecolor='#ffffff')
 for k,(t,P,T0,e,w,K0,lab) in enumerate(S): n=dips(t,ax[0,k],.3 if t=='199735531' else .5); ax[0,k].set_title(f'TIC {t}\n{lab}',loc='left',fontsize=11.5,pad=18); note(ax[0,k],f'{n} dips. Grey: single points. Blue: averages.'); g,m,o=orbit(t,P,T0,e,w,K0,ax[1,k]); note(ax[1,k],'Blue: Gaia. Orange: ground telescopes.'+more(o))
 ax[0,0].set_ylabel('Change in brightness (%)'); ax[1,0].set_ylabel('Star velocity (km/s)'); finish(fig,ax,'figures/three_companions.png')
+def sensitivity():
+    """figures/sensitivity.png: share of made-up orbits that the scan finds (tables/injections.csv)"""
+    R=list(csv.DictReader(open('tables/injections.csv'))); g=lambda k:np.array([float(r[k]) for r in R]); m,f,G=g('mass_mjup'),g('found'),g('gmag'); B=np.array([8,13,25,40,60,80,100,140,200,300]); fig,a=plt.subplots(figsize=(9,4.6),facecolor='#ffffff')
+    for lab,s,c,dy in(('Brighter than 12',G<12,'#0b3a75',-4),('Magnitude 12 to 13',(G>=12)&(G<13),'#257de0',4),('Fainter than 13',G>=13,'#8dbaf0',0)):
+        x,y,e=[],[],[]
+        for p,q in zip(B,B[1:]): k=f[s&(m>=p)&(m<q)]; x.append((p*q)**.5); y.append(100*k.mean()); e.append(100*(max(k.mean()*(1-k.mean()),.25/len(k))/len(k))**.5); print(f'  {lab:20s} {p}-{q} Jupiters: {100*k.mean():.0f}% of {len(k)}')
+        a.errorbar(x,y,e,c=c,lw=2,marker='o',ms=6,mec='#ffffff',mew=1,elinewidth=1.2); a.text(x[-1]*1.05,y[-1]+dy,lab,va='center',fontsize=9.5,color=INK)
+    a.axvline(89,c=ORANGE,lw=1.4,ls='--'); a.text(87,97,'TIC 63940954',ha='right',va='top',fontsize=9.5,color=INK); a.set_xscale('log'); a.set_xticks([10,20,40,80,160,300],['10','20','40','80','160','300']); a.minorticks_off(); a.set_xlim(8,460); a.set_ylim(0,100); a.set_xlabel('Mass of the added companion (Jupiters)'); a.set_ylabel('Found by the scan (%)'); finish(fig,a,'figures/sensitivity.png')
+sensitivity()
