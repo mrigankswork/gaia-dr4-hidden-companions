@@ -6,9 +6,17 @@ We predicted the star's velocity on 14 nights from Gaia DR4 and TESS alone, wrot
 
 ![Dips and velocities of TIC 63940954](figures/prediction_test.png)
 
-This is a data release from 31 December 2026. No professional astronomer has checked it yet.
+This is a data release from 31 December 2026, extended on 1 January 2027. No professional astronomer has checked it yet.
 
-## Results
+## Second test: 18 more stars, predictions posted first
+
+On 1 January 2027 we repeated the test on every star that met fixed criteria. We pushed the predictions to this repository and only then downloaded the spectra. By the rules we had posted, **10 predictions were confirmed, 7 were refuted and 1 could not be tested**. A second AI model measured the same 128 spectra without seeing a prediction and got 14 confirmed, 3 refuted and 1 undecided. [batch2/RESULTS.md](batch2/RESULTS.md) has every star, the failures and the reasons the two scores differ.
+
+The most interesting star is **TOI-6618**, a TESS planet candidate with a 35.8 day period. Its companion weighs **38.8 ± 3.6 Jupiters**, so it is most likely a brown dwarf: too heavy for a planet and too light for a star. The ESO spectra alone and Gaia alone give the same mass. Munim Technologies had listed an unverified Gaia-only fit of 46 ± 12 Jupiters in December 2026. The ground velocities confirm it and narrow the mass.
+
+![Predictions and measurements for 16 of the 18 stars](figures/batch2_test.png)
+
+## Results for the first three stars
 
 | | TIC 63940954 | TIC 165795955 | TIC 199735531 |
 |---|---|---|---|
@@ -81,7 +89,7 @@ python3 code/figure.py         # all figures
 
 The Gaia-only masses differ a little between `check_three.py` and `check_eso.py` (0.085 and 0.088 Suns for TIC 63940954). The first averages over all orbits on a grid and the second fits the single best orbit. Both agree within their errors, and the adopted masses come from `check_eso.py` and `check_ground.py`.
 
-`code/fetch_velocities.py` and `code/scan.py` repeat the scan, and `code/inject.py` repeats the test with made-up orbits (30 s). [RULES.md](RULES.md) has the rules written before each test, and our mistakes.
+`code/fetch_velocities.py` and `code/scan.py` repeat the scan, and `code/inject.py` repeats the test with made-up orbits (30 s). [RULES.md](RULES.md) has the rules written before each test, and our mistakes. The second test has its own [rules](batch2/RULES.md), code and tables in `batch2/`.
 
 A second AI model measured the same spectra and light curves without seeing our numbers. From the ESO spectra it got 0.086 ± 0.003 and 0.122 ± 0.006 Suns. Its reports are in [independent-check/](independent-check/).
 
@@ -106,7 +114,7 @@ Read these with care:
 
 Work by Mrigank ([@mrigankswork](https://github.com/mrigankswork)), done with AI models from Anthropic (Claude) and OpenAI (GPT).
 
-- Based on observations collected at the European Southern Observatory under ESO programmes 098.A-9019(A), 098.A-9006(A), 098.C-0292(A), 0105.A-9001(A), 0107.A-9003(A), 0108.A-9003(A) and 114.27TE.001, obtained from the [ESO Science Archive Facility](https://archive.eso.org).
+- Based on observations collected at the European Southern Observatory under ESO programmes 098.A-9019(A), 098.A-9006(A), 098.C-0292(A), 0105.A-9001(A), 0107.A-9003(A), 0108.A-9003(A) and 114.27TE.001, obtained from the [ESO Science Archive Facility](https://archive.eso.org). The programmes used in the second test are listed in [batch2/RESULTS.md](batch2/RESULTS.md).
 - This work uses data from the ESA mission [Gaia](https://www.cosmos.esa.int/gaia), processed by the Gaia Data Processing and Analysis Consortium (DPAC), and from the NASA mission [TESS](https://archive.stsci.edu/tess/), obtained from MAST.
 - Velocities for TIC 165795955 come from [SDSS/APOGEE](https://www.sdss.org) and [LAMOST](https://www.lamost.org). Candidate pages come from [ExoFOP](https://exofop.ipac.caltech.edu/tess/).
 - The line mask `code/G2.mas` is from the [CERES pipeline](https://github.com/rabrahm/ceres) (Brahm et al. 2017, MIT licence).

@@ -1,0 +1,18 @@
+"""Predicted and measured velocities of 16 of the 18 tested stars. python3 batch2/figure.py -> figures/batch2_test.png  (needs matplotlib)"""
+import csv,sys; sys.path.insert(0,'batch2'); from draws import *; import matplotlib; matplotlib.use('Agg'); import matplotlib.pyplot as plt
+rd=lambda p:list(csv.DictReader(open(p))); T=rd('batch2/targets.csv'); PR={r['file']:r for r in rd('batch2/predictions.csv')}; O=rd('batch2/measured.csv'); S=rd('batch2/measured_blind_second.csv'); M={r['tic']:r for r in rd('batch2/masses.csv')}; V={r['tic']:r['verdict'] for r in rd('batch2/verdicts.csv')}; V2={r['tic']:r['verdict'] for r in rd('batch2/verdicts_blind_second.csv')}; EX={r['file'] for r in rd('batch2/excluded.csv')}
+INK,GR,B,OR='#191919','#666666','#257de0','#f47230'; plt.rcParams.update({'font.family':'DejaVu Sans','font.size':8,'axes.edgecolor':'#c8c8c8','xtick.color':GR,'ytick.color':GR}); order=[t for t in ('350432166','166671025','53938271','394492339','394223845','291465998','278138619','162620529','169448771','67566164','23435610','39017649','452375478','108940329','142111219','4619242')]
+F,A=plt.subplots(4,4,figsize=(11,10.4),facecolor='white')
+for a,tic in zip(A.ravel(),order):
+    n,r=next((i,r) for i,r in enumerate(T) if r['tic']==tic); d=draws(r,np.random.default_rng([2030,n]))[:5]; P,T0=float(r['period_d']),float(r['mid_time_bjd']); x=np.linspace(0,1,81); q=np.array([np.percentile(velocity(*d,T0+u*P),[2.5,16,84,97.5]) for u in x]); a.fill_between(x,q[:,0],q[:,3],color='#e8f1fc',lw=0); a.fill_between(x,q[:,1],q[:,2],color='#b6d5f8',lw=0)
+    ph=lambda f:((float(PR[f]['bjd_tdb'])-T0)/P)%1; lo,hi=q[:,0].min(),q[:,3].max(); sec=[(ph(s['file']),float(s['velocity_km_s'])) for s in S if s['star']==tic and s['usable']=='1']; our=[(ph(s['file']),float(s['velocity_km_s'])) for s in O if s['tic']==tic and s['usable']=='1' and s['file'] not in EX and (tic not in('452375478','108940329'))]; bad=[(ph(s['file']),float(s['velocity_km_s'])) for s in O if s['tic']==tic and s['file'] in EX]
+    if sec: a.plot(*zip(*sec),'o',ms=8,mfc='none',mec=OR,mew=1.4)
+    if our: a.plot(*zip(*our),'o',ms=5,color=B,mec='white',mew=.7)
+    if bad: a.plot(*zip(*bad),'x',ms=6,color=GR,mew=1.3); lo,hi=min(lo,*[b[1] for b in bad if b[1]>lo-25] or [lo]),max(hi,*[b[1] for b in bad if b[1]<hi+25] or [hi])
+    m=.06*(hi-lo); a.set_ylim(lo-m,hi+m); a.set_xlim(0,1); a.set_xticks([0,.5,1]); [a.spines[k].set_visible(False) for k in('top','right')]; name='TOI-'+r['toi'].split('.')[0] if r['toi'] else 'TIC '+tic
+    a.set_title(name+(': %.0f ± %.0f Jupiters'%(float(M[tic]['mass_mjup']),float(M[tic]['mass_mjup_err'])) if tic in M else ''),loc='left',fontsize=8.6,color=INK,weight='bold',pad=14); a.text(0,1.015,'first: %s, second: %s'%(V[tic],V2[tic]),transform=a.transAxes,fontsize=7,color=GR,va='bottom')
+for a in A[-1]: a.set_xlabel('orbit phase (0 = mid-dip)',color=GR)
+for a in A[:,0]: a.set_ylabel('velocity, km/s',color=GR)
+from matplotlib.lines import Line2D; from matplotlib.patches import Patch
+F.legend(handles=[Patch(color='#b6d5f8',label='predicted, 68% range'),Patch(color='#e8f1fc',label='predicted, 95% range'),Line2D([],[],marker='o',ls='',color=B,mec='white',ms=6,label='measured (first)'),Line2D([],[],marker='o',ls='',mfc='none',mec=OR,mew=1.4,ms=8,label='measured blind (second)'),Line2D([],[],marker='x',ls='',color=GR,ms=6,label='spectrum of another star?')],loc='upper left',bbox_to_anchor=(.045,.953),ncol=5,frameon=False,fontsize=8.5)
+F.suptitle('Velocities predicted from Gaia and TESS, posted first, then measured in public ESO spectra',x=.05,y=.985,ha='left',fontsize=12.5,weight='bold',color=INK); F.tight_layout(rect=(.01,0,1,.935),h_pad=1.4,w_pad=1.1); F.savefig('figures/batch2_test.png',dpi=150)
