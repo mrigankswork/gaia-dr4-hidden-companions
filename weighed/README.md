@@ -55,7 +55,7 @@ The second AI model (GPT) got the spectra without periods, dip times or our numb
 - **The radii are not ours.** They are the public TESS values, rescaled to the star sizes in `stars.csv`. The star masses and sizes come from the TESS Input Catalog and Gaia, with errors wide enough to cover both.
 - **TOI-2673 has a companion star 1.06″ away**, about 25 to 45 times fainter, and its light enters the HARPS fibre. If the signal came from that redder star, it would be about twice as strong in the red half of the spectra as in the blue half. It is equal: 8.1 ± 1.1 m/s in blue and 8.5 ± 1.1 in red. We have not shown which of the two stars has the dips.
 - **TOI-2673's second signal** has a one-day alias at 1.098 days, and slow changes on the star could imitate a planet. It does not appear in the line width, the line shape or the depth of the lines. TESS covered about 11 of the expected crossings and shows no dip deeper than about 60 parts per million (`toi2673_dips.py`).
-- **TOI-3185's star** is between 1.9 and 2.3 Suns wide depending on the catalogue, so the planet's size and density are uncertain.
+- **TOI-3185's star** is between 1.9 and 2.3 Suns wide depending on the catalogue, so the planet's size and density are uncertain. [A 2026 study of planets around subgiant stars](https://arxiv.org/abs/2609.37517) gives a radius of 12.4 (11.9 to 13.5) Earths instead of our 15.4, which would raise the density to about 0.9 g/cm³. It gives no mass.
 - **TOI-1943** has a companion star 3.6″ away, too far to enter the fibre.
 - **The search for earlier results was done by an AI**: NASA Exoplanet Archive, ExoFOP, arXiv, OpenAlex, Zenodo, GitHub and Skydex, all on 1 January 2027. A paper could have been missed. If you know of one, please open an issue.
 

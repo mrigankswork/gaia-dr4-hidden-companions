@@ -46,6 +46,7 @@ The same search covered all open TESS candidates with at least 6 nights in the b
 
 - The star's radius is uncertain: published values run from 1.08 to 1.18 Suns. That moves the planet's radius from 5.8 to 6.3 Earths and its density from about 0.8 to 0.6.
 - What is left after the orbit is removed correlates with the colour of the velocity signal (CRX, r = +0.53, p = 0.01, one of 10 such tests). Star spots may add a little to the 3 m/s of extra scatter.
+- An unrelated star 2.1 magnitudes fainter lies 5.6″ away (Gaia). It is too far to enter the HARPS fibre, so the mass is safe, but TESS cannot separate the two. We used the published radius and did not check how it corrects for that light.
 - 23 nights are enough for a mass but not to exclude further planets.
 
 ## Run it
