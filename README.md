@@ -24,7 +24,7 @@ TIC 250367029 is on the TESS list as a warm Jupiter with a 22.31 day period. Pub
 
 ## Five planet candidates weighed
 
-Public HARPS spectra give masses for five TESS candidates that had none, as far as we can find: **TOI-1943.01 (15.5 Earths), TOI-2673.01 (14.5), TOI-2357.01 (58), TOI-2526.01 (87) and TOI-3185.01 (300)**. TOI-2673 also shows a second signal at 10.86 days, most likely another planet of at least 24 Earths. The same code gives the published values on six planets with known masses. [weighed/](weighed/) has the data, the checks and the limits.
+Public HARPS spectra give masses for five TESS candidates that had none, as far as we can find: **TOI-1943.01 (15.5 Earths), TOI-2673.01 (14.5), TOI-2357.01 (58), TOI-2526.01 (87) and TOI-3185.01 (300)**. TOI-2673 also shows a second signal at 10.86 days, most likely another planet of at least 24 Earths. As a control we ran the same code on eight signals with published masses: six agree, and the two weakest (below 3 m/s) failed our detection rule and came out too large. [weighed/](weighed/) has the data, the checks and the limits.
 
 ![Velocity of each star, folded on the orbit](figures/weighed.png)
 
