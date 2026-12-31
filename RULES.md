@@ -27,3 +27,5 @@
 - The predictions used Gaia times in Gaia's own time scale (TCB). The scripts now convert them to TDB. The shift is 20 seconds and changes no number.
 - An earlier version of our text said that TIC 63940954 B "is a star". A reviewer (another AI model) pointed out that the mass allows a brown dwarf at the 6% level, so we now say that it is not a planet and most likely a star.
 - An earlier version of our own notes called all three objects new. A wider search on the day of posting found that two of them had been listed by others in the week before.
+
+**The second batch** (1 January 2027): 18 more stars, with rules, code and predictions pushed before any spectrum was downloaded. See `batch2/RULES.md`.

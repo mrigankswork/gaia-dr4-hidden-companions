@@ -1,0 +1,11 @@
+"""Batch 2: the velocities that Gaia DR4 + TESS alone predict for every public FEROS and HARPS exposure of the stars that pass the selection rule in RULES.md.
+Written and pushed to GitHub before any of these spectra was downloaded.  python3 batch2/predict.py  (reads targets.csv, exposures.csv, gaia_rv/; writes predictions.csv, predicted_masses.csv)"""
+import csv,sys; sys.path.insert(0,'batch2'); from draws import *; from astropy.time import Time; from astropy.coordinates import SkyCoord,EarthLocation; import astropy.units as u
+rd=lambda p:list(csv.DictReader(open(p))); LS=EarthLocation.from_geodetic(-70.7346*u.deg,-29.2584*u.deg,2347*u.m); X=rd('batch2/exposures.csv'); out=[]; sm=[]
+for n,r in enumerate(rd('batch2/targets.csv')):
+    rng=np.random.default_rng([2027,n]); K,g,k,P,T0,score,ng=draws(r,rng); M=float(r['host_mass_sun']); m=companion_mass(P,K,rng.normal(M,.07*M,N).clip(.1),E[k,0])*1047.57; a=np.percentile(m,[2.5,16,50,84,97.5]); c=np.percentile(K,[16,50,84]); C=SkyCoord(float(r['ra'])*u.deg,float(r['dec'])*u.deg); mid=[]
+    for x in sorted((x for x in X if x['tic']==r['tic']),key=lambda x:float(x['mjd'])):
+        T=Time(float(x['mjd'])+float(x['exptime'])/2/86400,format='mjd',scale='utc',location=LS); bj=(T.tdb+T.light_travel_time(C)).jd; q=np.percentile(velocity(K,g,k,P,T0,bj),[2.5,16,50,84,97.5]); mid.append(q[2])
+        out.append(dict(tic=r['tic'],file=x['dp_id'],instrument=x['instrument'],eso_target=x['target_name'],bjd_tdb='%.5f'%bj,phase='%.4f'%(((bj-T0)/float(r['period_d']))%1),predicted_km_s='%.2f'%q[2],lo68='%.2f'%q[1],hi68='%.2f'%q[3],lo95='%.2f'%q[0],hi95='%.2f'%q[4]))
+    sm.append(dict(tic=r['tic'],toi=r['toi'],period_d='%.5f'%float(r['period_d']),gaia_visits=ng,score='%.1f'%score,K_lo68='%.2f'%c[0],K_median='%.2f'%c[1],K_hi68='%.2f'%c[2],mass_mjup_lo95='%.0f'%a[0],mass_mjup_lo68='%.0f'%a[1],mass_mjup_median='%.0f'%a[2],mass_mjup_hi68='%.0f'%a[3],mass_mjup_hi95='%.0f'%a[4],exposures=len(mid),predicted_spread_km_s='%.2f'%np.ptp(mid))); print(*sm[-1].values(),flush=True)
+for p,o in(('batch2/predictions.csv',out),('batch2/predicted_masses.csv',sm)): w=csv.DictWriter(open(p,'w',newline=''),o[0],lineterminator='\n'); w.writeheader(); w.writerows(o)
