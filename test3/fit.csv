@@ -1,0 +1,4 @@
+tic,signal,spectra,nights,period_d,trend,phase_shift_sigma,score,wrong_period_rate,K_m_s,K_err,K_sigma,K_circular,e,w,K_lo68,K_median,K_hi68,K_upper95,mass_earth_lo68,mass_earth_median,mass_earth_hi68,mass_earth_upper95,extra_scatter_m_s,bisector_r,bisector_p,width_r,width_p,verdict
+167085203,TOI6700.01,8,8,15.51775,0,0.0,3.9,0.6703,3483.7,1344.9,2.6,0.0,0.5,240,665.4,2254.3,5419.3,10708.0,2817.8,9421.4,21851.3,43372.7,1500,0.83,0.0102,-0.50,0.2070,not detected
+397423462,TOI3084.01,21,21,5.10576,0,0.0,9.0,0.0040,159.2,33.9,4.7,129.0,0.3,60,102.1,158.2,211.6,248.5,249.5,394.6,544.0,649.2,5/1,0.05,0.8250,-0.50,0.0280,hint
+250367029,CTOI250367029.01,16,16,22.30950,0,0.0,23.5,0.1968,2595.7,520.1,5.0,1706.3,0.3,300,1942.5,2520.2,3095.0,3456.9,8655.0,11297.0,13965.6,15730.3,1500,0.09,0.7288,0.06,0.8197,not detected

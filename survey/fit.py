@@ -40,7 +40,7 @@ def star(rows,sig,others=(),nwrong=10000,seed=0):
     S,z,(sc,i,K,eK,q,l1,jit)=max(R,key=lambda a:a[0])
     # K: average over eccentricity, direction and phase shift, weighted by how well each fits
     LP=np.concatenate([a[2][4]-a[1]**2/2 for a in R]); KK=np.concatenate([a[2][2] for a in R]); EE=np.concatenate([a[2][3] for a in R]); ec=np.tile(Eg[:,0],len(R)); wt=np.log(EE)+LP; p=np.exp(wt-wt.max()); p/=p.sum(); c=rng.choice(len(p),20000,p=p); dr=KK[c]+EE[c]*rng.standard_normal(20000)*np.sqrt(max(k/(k-2),1)); neg=(dr<0).mean(); dr=abs(dr)
-    M=float(sig['host_mass_sun'] or 1); ms=companion_mass(P,dr,rng.normal(M,.07*M,20000).clip(.1),ec[c])*317.83*1047.57; Kq=np.percentile(dr,[16,50,84,95])*1000; mq=np.percentile(ms,[16,50,84,95])
+    M=float(sig['host_mass_sun'] or 1); sM=float(sig.get('host_mass_err_sun') or .07*M); ms=companion_mass(P,dr,rng.normal(M,sM,20000).clip(.1),ec[c])*317.83*1047.57; Kq=np.percentile(dr,[16,50,84,95])*1000; mq=np.percentile(ms,[16,50,84,95])
     # wrong periods and phases, 0.5 to 100 days, never within 2% of the true one or of its simple multiples
     W=[]; tm=t.mean()
     while len(W)<nwrong:

@@ -2,7 +2,8 @@
 Zero point: FEROS from the O2 lines of our own atmosphere (as in batch2/combine.py), weighted by its own error. HARPS: none needed. Error of each velocity: scatter of the five fifths of the line list after removing each fifth's own constant for that star, divided by sqrt(5)."""
 import csv,glob,sys,collections as K; import numpy as np; C=299792.458; O=sys.argv[1]; R=[]; Y=[]
 for p in sorted(glob.glob(O+'[0-9]*_*.csv')): R+=list(csv.DictReader(open(p))); Y+=list(np.load(p[:-3]+'npz')['tel'])
-g=np.arange(np.log(6871),np.log(6922),1/C); Y=[np.where(np.isfinite(y),y,1.) for y in Y]; n=len(R); F=[i for i,r in enumerate(R) if r['instrument']=='FEROS' and float(r['snr'])>=3 and np.ptp(Y[i])>.1]; sh=np.zeros(n); es=np.full(n,9.)
+g=np.arange(np.log(6871),np.log(6922),1/C); Y=[np.clip(np.where(np.isfinite(y),y,1.),-.3,1.5) for y in Y]   # the clip was added after test 3: one spectrum with values near 1e8 had spoiled the O2 template for all others
+n=len(R); F=[i for i,r in enumerate(R) if r['instrument']=='FEROS' and float(r['snr'])>=3 and np.ptp(Y[i])>.1 and np.mean(abs(Y[i]-np.median(Y[i]))>.8)<.05]; sh=np.zeros(n); es=np.full(n,9.)
 for _ in range(8 if F else 0):
     A=np.average([np.interp(g,g-sh[i]/C,Y[i]) for i in F],0,weights=[min(float(R[i]['snr']),50)**2 for i in F]); B=np.gradient(A,g)/C; X=np.c_[np.ones(len(g)),A-A.mean(),B-B.mean()]; I=np.linalg.inv(X.T@X)
     for i in F: y=np.interp(g,g-sh[i]/C,Y[i]); q=I@X.T@y; sh[i]=np.clip(sh[i]-q[2]/q[1],-5,5); es[i]=((y-X@q).std()*I[2,2]**.5*3)/abs(q[1])

@@ -16,6 +16,18 @@ The most interesting star is **TOI-6618**, a TESS planet candidate with a 35.8 d
 
 ![Predictions and measurements for 16 of the 18 stars](figures/batch2_test.png)
 
+## A "warm Jupiter" with the wrong period: TIC 250367029
+
+TIC 250367029 is on the TESS list as a warm Jupiter with a 22.31 day period. Public HARPS spectra show that the period is **27.2682 days** and that the companion weighs **0.085 ± 0.005 Suns (88 ± 5 Jupiters)**: a star near the lowest possible mass, or just possibly a brown dwarf. The velocities alone told us when the dips should fall, and TESS shows them there in 2019, 2021, 2023 and 2026. This came out of a third test with predictions posted first. All three predictions failed, and [test3/RESULTS.md](test3/RESULTS.md) reports that too.
+
+![Orbit and dips of TIC 250367029](figures/tic250367029.png)
+
+## Five planet candidates weighed
+
+Public HARPS spectra give masses for five TESS candidates that had none, as far as we can find: **TOI-1943.01 (15.5 Earths), TOI-2673.01 (14.5), TOI-2357.01 (58), TOI-2526.01 (87) and TOI-3185.01 (300)**. TOI-2673 also shows a second signal at 10.86 days, most likely another planet of at least 24 Earths. The same code gives the published values on six planets with known masses. [weighed/](weighed/) has the data, the checks and the limits.
+
+![Velocity of each star, folded on the orbit](figures/weighed.png)
+
 ## A planet weighed: TOI-1036 b
 
 TOI-1036 b was a validated planet without a published mass. Public HARPS velocities give **28.6 ± 2.7 Earths**, and a density close to Saturn's. [toi-1036b/](toi-1036b/) has the data, the fit and the checks.
@@ -118,7 +130,7 @@ Read these with care:
 
 Work by Mrigank ([@mrigankswork](https://github.com/mrigankswork)), done with AI models from Anthropic (Claude) and OpenAI (GPT).
 
-- Based on observations collected at the European Southern Observatory under ESO programmes 098.A-9019(A), 098.A-9006(A), 098.C-0292(A), 0105.A-9001(A), 0107.A-9003(A), 0108.A-9003(A) and 114.27TE.001, obtained from the [ESO Science Archive Facility](https://archive.eso.org). The programmes used in the second test are listed in [batch2/RESULTS.md](batch2/RESULTS.md).
+- Based on observations collected at the European Southern Observatory under ESO programmes 098.A-9019(A), 098.A-9006(A), 098.C-0292(A), 0105.A-9001(A), 0107.A-9003(A), 0108.A-9003(A) and 114.27TE.001, obtained from the [ESO Science Archive Facility](https://archive.eso.org). The programmes used later are listed in [batch2/RESULTS.md](batch2/RESULTS.md), [test3/RESULTS.md](test3/RESULTS.md) and [weighed/](weighed/).
 - This work uses data from the ESA mission [Gaia](https://www.cosmos.esa.int/gaia), processed by the Gaia Data Processing and Analysis Consortium (DPAC), and from the NASA mission [TESS](https://archive.stsci.edu/tess/), obtained from MAST.
 - Velocities for TIC 165795955 come from [SDSS/APOGEE](https://www.sdss.org) and [LAMOST](https://www.lamost.org). Candidate pages come from [ExoFOP](https://exofop.ipac.caltech.edu/tess/).
 - The line mask `code/G2.mas` is from the [CERES pipeline](https://github.com/rabrahm/ceres) (Brahm et al. 2017, MIT licence).
