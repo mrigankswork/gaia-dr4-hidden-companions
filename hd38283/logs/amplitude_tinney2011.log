@@ -1,0 +1,7 @@
+tinney2011 ecc mlc HARPS K at the predicted orbit 0.9 +- 0.9 (AAT 9.7 +- 1.1); share of draws where HARPS reaches the AAT value: 0.0000
+tinney2011 ecc drs HARPS K at the predicted orbit -0.8 +- 1.2 (AAT 9.7 +- 1.1); share of draws where HARPS reaches the AAT value: 0.0000
+tinney2011 circ mlc HARPS K at the predicted orbit 0.7 +- 0.8 (AAT 9.0 +- 1.0); share of draws where HARPS reaches the AAT value: 0.0000
+tinney2011 circ drs HARPS K at the predicted orbit -1.1 +- 1.1 (AAT 9.0 +- 1.0); share of draws where HARPS reaches the AAT value: 0.0000
+circular orbit, any phase, 350-375 d: best K 0.7 to 1.9, 95% limit at most 3.9
+AAT circular: best P 363.50, lnL lower by 0.7 at 365.25
+AAT two circular: best 363.0 and 121.3, lnL lower by 3.3 at 365.25 and 121.75

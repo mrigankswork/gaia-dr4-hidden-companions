@@ -1,0 +1,4 @@
+== tinney2011 52 circ 15920 samples | P 363.50 +- 1.50 K 9.03 +- 0.97  jitter 4.57 +- 0.57
+   AAT rms about best start 4.83
+   mlc nights 25 scatter 3.16 predicted scatter 7.0 (5.1 to 8.7) | ln(no planet : planet) = 13.5 | months left out: 10.8 to 14.9 | power: share of fake planets with ln > 5: 1.00, > 3: 1.00
+   drs nights 17 scatter 3.40 predicted scatter 7.1 (4.8 to 8.8) | ln(no planet : planet) = 12.4 | months left out: 8.6 to 13.2 | power: share of fake planets with ln > 5: 0.97, > 3: 0.99

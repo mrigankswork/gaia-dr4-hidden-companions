@@ -1,0 +1,4 @@
+== wittenmyer2013 61 ecc 15920 samples | P 361.84 +- 1.61 K 9.79 +- 1.33 e 0.17 +- 0.17 jitter 5.26 +- 0.57
+   AAT rms about best start 5.31
+   mlc nights 25 scatter 3.16 predicted scatter 7.4 (5.3 to 9.2) | ln(no planet : planet) = 16.3 | months left out: 11.6 to 17.8 | power: share of fake planets with ln > 5: 1.00, > 3: 1.00
+   drs nights 17 scatter 3.40 predicted scatter 7.6 (5.6 to 9.6) | ln(no planet : planet) = 12.9 | months left out: 9.0 to 14.7 | power: share of fake planets with ln > 5: 0.99, > 3: 1.00

@@ -16,6 +16,14 @@ The most interesting star is **TOI-6618**, a TESS planet candidate with a 35.8 d
 
 ![Predictions and measurements for 16 of the 18 stars](figures/batch2_test.png)
 
+## A planet listed since 2011 that HARPS does not see: HD 38283 b
+
+HD 38283 b has been listed since 2011 as a giant planet on a one-year orbit that swings its star by 10 m/s. In 25 public HARPS nights the swing at that orbit is **0.6 ± 0.9 m/s**. The original signal follows the Earth's own motion, which points to a yearly error in the older velocities, although the discovery team looked for one and found none. We say "not seen", not "does not exist". [hd38283/](hd38283/) has the test and the arguments against it.
+
+![What the published planet predicts for HARPS, and what HARPS saw](figures/hd38283.png)
+
+It came out of a wider test. We took **175 published planets** and looked for each one in HARPS data taken after its discovery. Of the 105 with a clear answer, **102 are still there**, and the other three had already been revised by other teams. [audit/](audit/) has every verdict, and the control that failed first.
+
 ## Two planets with the same mass, built differently: HD 108236
 
 HD 108236 is a bright, Sun-like star with five known planets. Public velocities from three telescopes give its two inner planets the same mass, **4.7 ± 0.4 and 4.8 ± 0.6 Earths**. One is as dense as rock. The other is a third wider, so it must hold a hydrogen layer or a lot of water. Rough masses had been published before; these are the first above 5 sigma that we could find. One of our five rules was badly designed and failed, and [hd108236/](hd108236/) explains it.
