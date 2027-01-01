@@ -80,6 +80,8 @@ python3 hd108236/figure.py
 | `espresso.csv` | velocities from 51 ESPRESSO spectra, ours and ESO's, made by `espresso_velocities.py` |
 | `pfs_teske2021.csv` | 33 velocities published by Teske et al. (2021) |
 
+The fit uses 239 of these 242 velocities. It leaves out two very noisy exposures (one HARPS, one ESPRESSO) and the only ESPRESSO exposure from 2023, which has no others near it to set its zero point.
+
 ## Credits
 
 Spectra from the ESO Science Archive: HARPS programmes 1102.C-0249 (Armstrong), 1102.C-0923 and 106.21TJ.001 (Gandolfi); ESPRESSO programmes 113.26VA.001 (Wilson), 1104.C-0350 and 110.24CD.003 (Pepe), and 115.27WY.001 (Zak). PFS velocities: Teske et al. (2021), through VizieR. Transits: NASA TESS and ESA CHEOPS. Star: 0.869 ± 0.05 Suns (Bonfanti et al. 2021). Rock curves after Zeng et al. (2019), hydrogen layer after Lopez & Fortney (2014).
