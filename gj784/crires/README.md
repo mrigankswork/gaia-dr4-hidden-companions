@@ -1,6 +1,6 @@
 # CRIRES+ velocities of GJ 784, measured from the public spectra
 
-Written and pushed **before** the velocities were compared with the predicted curve in [PREDICTION-2.md](../PREDICTION-2.md).
+The code and velocities were pushed in commit `285a930`, **before** they were compared with the predicted curve in [PREDICTION-2.md](../PREDICTION-2.md). The files in `CHECKSUMS.txt` have not changed since. The result is in the [main page](../README.md).
 
 - `crv.py` measures one piece of spectrum, `crv_run.sh h ip=h` runs the seven useful pieces, `crv_comb.py` combines them, `crv_test.py` holds the posted test.
 - `spectra.csv`: one velocity for each gas-cell spectrum. `nights.csv`: one for each night. `CHECKSUMS.txt`: fingerprints of the frozen files.
@@ -19,3 +19,9 @@ What was checked before opening the curve:
 | expected error of the swing, 11 new nights | 3.34 m/s, so the new nights alone are too few |
 
 Six settings were tried (blur shape, wavelength scale, smoothing, background). All gave nearly the same internal agreement. The one with a free lopsided blur was slightly the best and was kept. Four of the eleven pieces of spectrum were dropped because their scatter was 70 to 220 m/s.
+
+## Added after the curve was opened
+
+- `crv_fix.py` and `nights_corrected.csv`: the frozen velocities are too high by the square of the Earth's motion divided by the speed of light, at most 2.5 m/s, because `crv.py` adds speeds where it should multiply shifts. A second AI model found this. The verdicts do not change.
+- `crv_more.py` and `crv_nocell.py`: how much the result depends on single nights, pieces and settings, and the spectra without the gas cell. They run on the frozen velocities. In `crv_more.py` the error of the free-timing swing should read 1.22 m/s, not 1.14.
+- The fake-planet check changed the assumed motion of the Earth. It shows that the code returns a real shift at full size. It does not show how often noise can imitate one.

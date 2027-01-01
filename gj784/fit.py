@@ -37,6 +37,15 @@ def crires():
     g=c.groupby(np.floor(c.bjd-.3)); n=pd.DataFrame(dict(t=g.bjd.mean(),v=g.velocity_m_s.mean(),e=g.error_m_s.apply(lambda x:np.sqrt((x**2).sum())/len(x)))); return pd.concat([n,pd.DataFrame(dict(t=[2459443.65],v=[m],e=[5.34/35**.5]))]).sort_values('t').reset_index(drop=True)
 def test_A(n,ab,K,eK,say=print):
     o=np.ones(len(n)); u=wave(n.t,6.65855)@ab/K; b,C,s,L=best_jitter(np.c_[u,o],n.v.values,n.e.values); k,ek=b[0],C[0,0]**.5; j=np.hypot(ek,eK); v='PASS' if k>=3*ek and abs(k-K)<=2*j else 'FAIL' if k+2*ek<2.5 else 'UNDECIDED'; say('  swing along the predicted curve %.2f +- %.2f m/s, %.1f joint errors from %.2f: %s'%(k,ek,abs(k-K)/j,K,v)); return k,ek,L
+# ---------- tests C and D: our own CRIRES+ velocities ----------
+def reml(A,v,e):
+    """straight fit with a free extra scatter"""
+    def L(s): w=1/(e*e+s*s); H=(A*w[:,None]).T@A; b=np.linalg.solve(H,A.T@(w*v)); r=v-A@b; return .5*(w*r*r).sum()-.5*np.log(w).sum()+.5*np.linalg.slogdet(H)[1],b,np.linalg.inv(H)
+    s=min(np.linspace(0,20,2001),key=lambda s:L(s)[0]); return *L(s)[1:],s
+def test_CD(n,name,K=4.94,eK=.68):
+    t,v,e=n.bjd_tdb.values,n.velocity_ms.values,n.error_ms.values; o=np.ones(len(t)); cv=lambda t:wave(t,6.65855)@np.array([-2.867,4.027])/K; b,C,s=reml(np.c_[o,cv(t)],v,e); k,ek=b[1],C[1,1]**.5; j=np.hypot(ek,eK); ok='PASS' if k>=3*ek and abs(k-K)<2*j else 'FAIL' if k+2*ek<2.5 else 'UNDECIDED'
+    s0=reml(o[:,None],v,e)[2]; w=1/(e*e+s0*s0); g=np.random.default_rng(1); Q=g.uniform(1/40,1/2,2000); ph=g.uniform(0,tau,2000); f=lambda c:np.linalg.solve((np.c_[o,c]*w[:,None]).T@np.c_[o,c],np.c_[o,c].T@(w*v))[1]; c=sum(f(np.cos(tau*(t-REF)*q+h))>=f(cv(t)) for q,h in zip(Q,ph))
+    print('  %-28s %2d nights: swing %.2f +- %.2f m/s, %.2f times its error, %.1f joint errors from %.2f: %s; %d of 2,000 random curves give as much'%(name,len(t),k,ek,k/ek,abs(k-K)/j,K,ok,c)); return k,ek
 # ---------- test B: Gaia ----------
 def share(t,Y,F):
     """share of the scatter explained by a sine, for many series at once"""
@@ -56,6 +65,8 @@ if __name__=='__main__':
     for _ in range(2000): p=1/rng.uniform(1/20,1/2); h=rng.uniform(0,tau); r=best_jitter(np.c_[np.cos(tau/p*(n.t-REF)+h),np.ones(len(n))],n.v.values,n.e.values); c+=(r[0][0]>0)&(r[3]>=L)
     print('  random periods and phases as good: %d of 2,000'%c); print('  without 17 August 2021:',end=''); test_A(n[abs(n.t-2459443.65)>.01],A0,4.94,.68); print('  every night with the same weight:',end=''); test_A(n.assign(e=5.),A0,4.94,.68)
     g=lambda m,s:np.exp(-.5*((k-m)/np.hypot(ek,s))**2)/np.hypot(ek,s); print('  a swing of 4.94 +- 0.68 is %.0f times less likely than one of 2.5, and %.0f times less likely than none'%(g(2.5,0)/g(4.94,.68),g(0,0)/g(4.94,.68)))
+    n=rd('crires/nights.csv'); new=n.in_2025_paper_period.eq('no'); print('TESTS C AND D, our own CRIRES+ velocities (PREDICTION-2.md)'); k,ek=test_CD(n,'C, all nights'); test_CD(n[new],'D, nights no paper has used'); test_CD(n[~new],'(the other nights)'); n2=rd('crires/nights_corrected.csv'); print(' with the correction found after the freeze'); k,ek=test_CD(n2,'C, all nights'); test_CD(n2[new],'D, nights no paper has used')
+    w=1/np.array([eK,ek])**2; m=(w*np.array([K,k])).sum()/w.sum(); em=w.sum()**-.5; print('  average with the %d nights above: %.2f +- %.2f m/s, at least %.1f +- %.1f Earths'%(len(set(np.floor(d.bjd-.2))),m,em,earths(m,P),earths(em,P)))
     y=rd('gaia_visits.csv'); rng=np.random.default_rng(2); F,z,m=spin(y,2000,rng); i=z.argmax(); near=abs(1/F-19.976)<.25; print('TEST B, Gaia DR4 brightness (PREDICTION.md): %d visits\n  strongest period %.2f d (%.0f%% of the scatter), %d of 2,000 shuffled series as strong: %s'%(len(y),1/F[i],100*z[i],m,'AGAINST the planet' if near[i] and m<20 else 'FOR the planet' if m<20 else 'NO INFORMATION'))
     for p in (1/F[i],19.976): print('  brightness swing at %.2f d: %.2f +- %.2f parts per thousand'%(p,*sine(y,p)))
     for s,q in rd('gaia_comparison_stars.csv').groupby('gaia_source_id'): f,x,m=spin(q,200,rng); print('  comparison star %d (G %.2f): strongest %.2f d, %d of 200 shuffles as strong, scatter %.1f'%(s,q.g_mag.iloc[0],1/f[x.argmax()],m,q.brightness_ppt.std()))

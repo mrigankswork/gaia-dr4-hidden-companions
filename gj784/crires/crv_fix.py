@@ -1,0 +1,10 @@
+"""After the freeze a second AI model found a slip in crv.py: the Earth's motion must be removed by multiplying the shifts, not by adding the speeds.
+The frozen velocities are therefore too high by (Earth's motion)^2/c, at most 2.5 m/s.  This takes it out and repeats tests C and D."""
+import sys,numpy as np,pandas as pd; sys.path.insert(0,'nirps'); import crv_comb as c, crv_test as T
+D='../../publish/gaia-dr4-hidden-companions/gj784/crires/'; fix=lambda R:dict(R,v=R['v']-R['berv']**2/299792.458*1e3); R=c.combine(c.read('h')); F=fix(R); N=T.nights(F); t,v,e,k=N.T; new=t>T.NEW
+pd.DataFrame(dict(bjd_tdb=t.round(5),velocity_ms=v.round(2),error_ms=e.round(2),spectra=k.astype(int),in_2025_paper_period=np.where(new,'no','yes'))).to_csv(D+'nights_corrected.csv',index=False); print('largest change %.2f m/s'%(R['berv']**2/299792.458*1e3).max())
+for lab,q in (('C, all nights',new|~new),('D, new nights',new),('(the other nights)',~new)): a,b,s=T.swing(t[q],v[q],e[q]); print('%-20s %.2f +- %.2f  %.2f times its error, extra scatter %.1f -> %s; random curves %d, periods %d of 2000'%(lab,a,b,a/b,s,T.verdict(a,b),*T.rand(t[q],v[q],e[q])[1::-1]))
+A=np.c_[np.ones(len(t)),np.sin(2*np.pi*(t-2459500)/T.P0),np.cos(2*np.pi*(t-2459500)/T.P0)]; b,V,s,_=T.gls(A,v,e); K=np.hypot(b[1],b[2]); u=b[1:]/K; p=np.array([u[1],-u[0]]); print('free timing %.2f +- %.2f, off by %.0f +- %.0f deg'%(K,(u@V[1:,1:]@u)**.5,np.degrees((np.arctan2(b[1],b[2])-np.arctan2(-2.867,4.027)+np.pi)%(2*np.pi)-np.pi),np.degrees((p@V[1:,1:]@p)**.5/K)))
+print('other settings: ',end='')
+for g in ('a','h','w3','r1','r10','b1'): n=T.nights(fix(c.combine(c.read(g,skip=[(4,1),(4,2),(5,1),(6,3)])))); x=T.swing(*n.T[:3]); print('%s %.2f +- %.2f %s'%(g,*x[:2],T.verdict(*x[:2])),end='; ')
+B=T.nights(fix(c.combine(c.read('h'),False))); x=T.swing(*B.T[:3]); print('\nno-cell spectra %.2f +- %.2f'%x[:2]); L=[T.swing(np.delete(t,i),np.delete(v,i),np.delete(e,i))[0] for i in range(len(t))]; print('leave one night out %.2f to %.2f'%(min(L),max(L)))

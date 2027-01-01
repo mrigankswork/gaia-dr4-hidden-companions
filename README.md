@@ -24,9 +24,9 @@ HD 38283 b has been listed since 2011 as a giant planet on a one-year orbit that
 
 It came out of a wider test. We took **175 published planets** and looked for each one in HARPS data taken after its discovery. Of the 105 with a clear answer, **102 are still there**, and the other three had already been revised by other teams. [audit/](audit/) has every verdict, and the control that failed first.
 
-## A planet candidate 20 light years away, tested four more times: GJ 784 b
+## A planet candidate 20 light years away, put through new tests: GJ 784 b
 
-In 2019 a team listed a possible planet with a 6.66-day orbit around the red dwarf GJ 784. We put it through four tests with the rules written first. **It passed two and two were undecided, one of them leaning against it.** The star moved on time in 31 unused ESPRESSO nights. Gaia DR4 shows that the star spins in 21.15 days, not the 19.98 days that the simplest star-spot explanation needs. But CRIRES+ velocities at 2.3 micrometres show a smaller swing than a planet should give. If it is a planet, it weighs at least 10.3 ± 1.4 Earths. It is a plausible candidate, **not proven**.
+In 2019 a team listed a possible planet with a 6.66-day orbit around the red dwarf GJ 784. We tested it with rules written first. **It passed two tests and failed none; two questions are undecided.** The star moved on time in 31 unused ESPRESSO nights. Gaia DR4 shows that the star spins in 21.15 days, not the 19.98 days that the simplest star-spot explanation needs. We also measured 39 nights of infrared CRIRES+ spectra ourselves, 11 of them in no paper that we know of. They show a swing of 3.4 ± 1.2 m/s on time, just short of what our posted rule asks for. If it is a planet, it weighs at least 10.3 ± 1.4 Earths. It is a well supported candidate, **not proven**.
 
 [gj784/](gj784/) has the data, the odds and the limits. It also has the same kind of check for 56 other candidates from that study: 11 of the 57 signals do not show up in newer data.
 

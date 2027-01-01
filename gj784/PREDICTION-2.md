@@ -67,3 +67,20 @@ Relative to the star's mean, error about ± 0.7 m/s.
 | 12 Oct 2024 | 2460596.499 | +0.7 | no |
 | 22 Oct 2024 | 2460606.506 | -0.8 | no |
 | 30 Aug 2026 | 2461283.661 | +4.9 | no |
+
+---
+
+## Results (added 2 January 2027, after the rules above)
+
+The code and the velocities were frozen and pushed in commit `285a930` before the curve was opened.
+
+| | Nights | Swing along the predicted curve | Verdict |
+|---|---|---|---|
+| **Test C**, all nights | 39 | 3.40 ± 1.19 m/s, 2.9 times its error, 1.1 joint errors from 4.94 | **UNDECIDED** |
+| **Test D**, nights not in the paper | 11 | 5.89 ± 3.06 m/s, 1.9 times its error | **UNDECIDED** |
+
+- **Was the code good enough?** A fake planet came back at 100 %. The expected error was 1.28 m/s, below the limit of 1.65.
+- **Random periods with free timing:** 42 of 2,000 do as well. Of 2,000 random curves, 6 give as large a swing in the predicted direction.
+- **Against the published figure:** on the nights that both have, the figure gives 2.2 ± 1.6 m/s and our velocities 2.3 ± 1.2. The low value of test A came from nights that are not in the archive list we used.
+- **A slip found later:** our correction for the Earth's motion left out a term of at most 2.5 m/s. Put right, test C gives 3.54 ± 1.25 and test D 5.86 ± 3.34. Both stay undecided.
+- **Two differences from the plan:** the table above lists 40 nights, but one of them (3 September 2023) has no spectrum with the gas cell. We compared two halves of the spectrum and repeats within a night, not two halves of each night.
