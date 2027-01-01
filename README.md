@@ -44,7 +44,9 @@ Public HARPS spectra give masses for five TESS candidates that had none, as far 
 
 ## A planet weighed: TOI-1036 b
 
-TOI-1036 b was a validated planet without a published mass. Public HARPS velocities give **28.6 ± 2.7 Earths**, and a density close to Saturn's. [toi-1036b/](toi-1036b/) has the data, the fit and the checks.
+TOI-1036 b was a validated planet without a published mass. Public HARPS velocities give **28.6 ± 2.7 Earths**, and a density a little below Saturn's. [toi-1036b/](toi-1036b/) has the data, the fit and the checks.
+
+**Corrected on 1 January 2027:** three planets are wider than we first said: TOI-1036 b (6.3 Earths, was 6.0), TOI-2357.01 (12.9, was 11.95) and TOI-3185.01 (17.6, was 15.4). Avi Agola found this, and our own fits agree. The masses did not change. [size-check/](size-check/) explains each one.
 
 ## Results for the first three stars
 

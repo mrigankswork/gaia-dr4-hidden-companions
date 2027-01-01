@@ -1,0 +1,27 @@
+['1036', 'T200'] sectors [(9, 'TESS-SPOC'), (36, 'SPOC'), (63, 'SPOC'), (90, 'SPOC'), (100, 'SPOC')] dips 29 points 4138 chi2/n 0.99 steps 272 halves k 0.04926 0.04908
+k 0.0492 (0.0487-0.0497)  b 0.30 (0.20-0.40)  rho 0.626 (0.556-0.676) Suns dP 0.000003 dT 0.0002
+radius with star 1.176+-0.059: 6.31 (5.99-6.63) Earths
+['2357', 'T200'] sectors [(10, 'TESS-SPOC'), (37, 'TESS-SPOC'), (64, 'SPOC'), (101, 'SPOC'), (102, 'SPOC')] dips 14 points 1645 chi2/n 1.00 steps 575 halves k 0.07678 0.07684
+k 0.0768 (0.0759-0.0777)  b 0.82 (0.81-0.83)  rho 0.407 (0.378-0.443) Suns dP 0.000012 dT 0.0013
+radius with star 1.540+-0.060: 12.91 (12.38-13.43) Earths
+['3185', 'T200'] sectors [(11, 'TESS-SPOC'), (37, 'TESS-SPOC'), (38, 'TESS-SPOC'), (64, 'SPOC'), (101, 'SPOC'), (102, 'SPOC')] dips 36 points 3426 chi2/n 1.01 steps 223 halves k 0.07481 0.07466
+k 0.0747 (0.0736-0.0759)  b 0.90 (0.89-0.91)  rho 0.139 (0.132-0.150) Suns dP -0.000016 dT -0.0012
+radius with star 2.200+-0.070: 17.94 (17.32-18.58) Earths
+['1036', 'free', 'T150'] sectors [(9, 'TESS-SPOC'), (36, 'SPOC'), (63, 'SPOC'), (90, 'SPOC'), (100, 'SPOC')] dips 29 points 4138 chi2/n 0.99 steps 207 halves k 0.04973 0.04947
+k 0.0496 (0.0492-0.0502)  b 0.41 (0.33-0.50)  rho 0.548 (0.474-0.611) Suns dP 0.000003 dT 0.0002
+radius with star 1.176+-0.059: 6.37 (6.05-6.70) Earths
+['2357', 'free', 'T150'] sectors [(10, 'TESS-SPOC'), (37, 'TESS-SPOC'), (64, 'SPOC'), (101, 'SPOC'), (102, 'SPOC')] dips 14 points 1645 chi2/n 1.00 steps 441 halves k 0.07517 0.07521
+k 0.0752 (0.0739-0.0763)  b 0.76 (0.70-0.79)  rho 0.597 (0.493-0.783) Suns dP 0.000013 dT 0.0014
+radius with star 1.540+-0.060: 12.62 (12.09-13.15) Earths
+['3185', 'free', 'T150'] sectors [(11, 'TESS-SPOC'), (37, 'TESS-SPOC'), (38, 'TESS-SPOC'), (64, 'SPOC'), (101, 'SPOC'), (102, 'SPOC')] dips 36 points 3426 chi2/n 1.01 steps 172 halves k 0.07436 0.07463
+k 0.0745 (0.0733-0.0761)  b 0.90 (0.89-0.91)  rho 0.139 (0.129-0.150) Suns dP -0.000016 dT -0.0011
+radius with star 2.200+-0.070: 17.90 (17.26-18.57) Earths
+['1036', 'QLP', 'T100'] sectors [(9, 'QLP'), (36, 'QLP'), (63, 'QLP'), (90, 'QLP'), (100, 'QLP')] dips 30 points 4328 chi2/n 1.01 steps 120 halves k 0.04729 0.04718
+k 0.0472 (0.0467-0.0477)  b 0.42 (0.34-0.48)  rho 0.555 (0.504-0.612) Suns dP 0.000002 dT 0.0001
+radius with star 1.176+-0.059: 6.06 (5.74-6.37) Earths
+['2357', 'QLP', 'T100'] sectors [(10, 'QLP'), (37, 'QLP'), (64, 'QLP'), (101, 'QLP'), (102, 'QLP')] dips 14 points 2108 chi2/n 1.07 steps 262 halves k 0.07296 0.07278
+k 0.0729 (0.0719-0.0740)  b 0.82 (0.80-0.83)  rho 0.416 (0.378-0.459) Suns dP -0.000011 dT 0.0029
+radius with star 1.540+-0.060: 12.24 (11.74-12.75) Earths
+['3185', 'QLP', 'T100'] sectors [(11, 'QLP'), (37, 'QLP'), (38, 'QLP'), (64, 'QLP'), (101, 'QLP'), (102, 'QLP')] dips 38 points 4088 chi2/n 1.05 steps 97 halves k 0.06900 0.06940
+k 0.0693 (0.0679-0.0707)  b 0.89 (0.88-0.90)  rho 0.154 (0.142-0.169) Suns dP -0.000024 dT -0.0005
+radius with star 2.200+-0.070: 16.63 (15.98-17.30) Earths

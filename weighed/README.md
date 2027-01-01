@@ -11,16 +11,18 @@ These five objects are on the public TESS list as unconfirmed planet candidates.
 | TOI-1943.01 | 1.7426 | 8.6 ± 0.5 | **15.5** (14.2 to 16.9) | 3.28 ± 0.17 | 2.4 (2.0 to 2.9) | 29 |
 | TOI-2673.01 | 1.9127 | 7.6 ± 0.6 | **14.5** (13.2 to 15.9) | 2.32 ± 0.10 | 6.4 (5.4 to 7.5) | 86 |
 | TOI-2673, second signal | 10.863 ± 0.013 | 7.1 ± 0.6 | **at least 24.1 ± 2.4** | no dip seen | | 86 |
-| TOI-2357.01 | 7.0925 | 16.4 ± 1.5 | **58** (52 to 64) | 11.95 ± 0.59 | 0.19 (0.16 to 0.22) | 30 |
+| TOI-2357.01 | 7.0925 | 16.4 ± 1.5 | **58** (52 to 64) | 12.9 ± 0.5 | 0.15 (0.13 to 0.18) | 30 |
 | TOI-2526.01 | 8.0114 | 27.5 ± 2.5 | **87** (77 to 97) | 11.87 ± 0.58 | 0.28 (0.24 to 0.34) | 17 |
-| TOI-3185.01 | 3.5601 | 95.4 ± 4.3 | **300** (279 to 321) | 15.4 ± 1.5 | 0.45 (0.34 to 0.62) | 24 |
+| TOI-3185.01 | 3.5601 | 95.4 ± 4.3 | **300** (279 to 321) | 17.6 ± 0.6 | 0.30 (0.27 to 0.35) | 24 |
+
+**Corrected on 1 January 2027:** the radii and densities of TOI-2357.01 and TOI-3185.01. They were 11.95 and 15.4 Earths. Avi Agola measured larger values, and our own check agrees. The masses did not change. See [size-check/](../size-check/).
 
 For scale, Neptune weighs 17 Earths, Saturn 95 and Jupiter 318. Water has a density of 1 g/cm³.
 
 - **TOI-1943.01** is close to Neptune's mass and orbits in 42 hours. Planets of this size are rare so close to a star. NASA's archive lists 14 planets with a measured mass, a period below 2 days and a size of 2.7 to 5 Earths.
 - **TOI-2673.01** is dense for its size: rock, or rock with a thin layer of gas or water. In NASA's archive, no planet of 2.0 to 2.7 Earth radii with a measured mass above 10.5 Earths has a period this short. The nearest is K2-370 b at 2.14 days.
 - **TOI-2673's second signal** is most likely a second planet that does not cross the star. It is weaker evidence than the others, because no dip marks its period.
-- **TOI-2357.01** has a density of about a fifth of water's. The public notes said that its real period could be twice as long. The velocities settle this: 14.18 days fits hardly better than a steady star (score 4, against 51 for 7.09 days).
+- **TOI-2357.01** has a density of about a seventh of water's. The public notes said that its real period could be twice as long. The velocities settle this: 14.18 days fits hardly better than a steady star (score 4, against 51 for 7.09 days).
 - **TOI-2526.01** is a little lighter than Saturn and larger than it.
 - **TOI-3185.01** is a hot planet of about Jupiter's mass.
 
@@ -52,10 +54,10 @@ The second AI model (GPT) got the spectra without periods, dip times or our numb
 
 ## What could be wrong
 
-- **The radii are not ours.** They are the public TESS values, rescaled to the star sizes in `stars.csv`. The star masses and sizes come from the TESS Input Catalog and Gaia, with errors wide enough to cover both.
+- **Most of the radii are not ours.** For TOI-2357.01 and TOI-3185.01 they come from fits of the TESS dips ([size-check/](../size-check/)). The others are the public TESS values, rescaled to the star sizes in `stars.csv`. Avi Agola also checked TOI-2526.01, and its size held up (12.0 Earths). TOI-1943.01 and TOI-2673.01 have not been checked this way and could be a little wider than listed. The star masses and sizes come from the TESS Input Catalog and Gaia, with errors wide enough to cover both.
 - **TOI-2673 has a companion star 1.06″ away**, about 25 to 45 times fainter, and its light enters the HARPS fibre. If the signal came from that redder star, it would be about twice as strong in the red half of the spectra as in the blue half. It is equal: 8.1 ± 1.1 m/s in blue and 8.5 ± 1.1 in red. We have not shown which of the two stars has the dips.
 - **TOI-2673's second signal** has a one-day alias at 1.098 days, and slow changes on the star could imitate a planet. It does not appear in the line width, the line shape or the depth of the lines. TESS covered about 11 of the expected crossings and shows no dip deeper than about 60 parts per million (`toi2673_dips.py`).
-- **TOI-3185's star** is between 1.9 and 2.3 Suns wide depending on the catalogue, so the planet's size and density are uncertain. [A 2026 study of planets around subgiant stars](https://arxiv.org/abs/2609.37517) gives a radius of 12.4 (11.9 to 13.5) Earths instead of our 15.4, which would raise the density to about 0.9 g/cm³. It gives no mass.
+- **TOI-3185's star** is 1.9 to 2.3 Suns wide depending on the catalogue. We now use 2.20 ± 0.06, from the Gaia DR4 distance (641 parsecs). [A 2026 study of planets around subgiant stars](https://arxiv.org/abs/2609.37517) gives the planet a radius of 12.4 (11.9 to 13.5) Earths. That would need a star only about 1.55 Suns wide, which does not fit this distance. It gives no mass.
 - **TOI-1943** has a companion star 3.6″ away, too far to enter the fibre.
 - **The search for earlier results was done by an AI**: NASA Exoplanet Archive, ExoFOP, arXiv, OpenAlex, Zenodo, GitHub and Skydex, all on 1 January 2027. A paper could have been missed. If you know of one, please open an issue.
 

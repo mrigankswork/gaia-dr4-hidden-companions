@@ -10,8 +10,8 @@ def two(rows,sg,P2=10.863):
             if r.x[0]>0 and r.x[2]>0 and(best is None or L>best[0]): best=(L,r,j)
     L,r,j=best; C=np.linalg.inv(r.jac.T@r.jac); return r.x,C,j
 def one(sg):
-    rows=[r for r in rd('weighed/velocities.csv') if r['tic']==sg['tic'] and r['usable']=='1']; o=star(rows,sg,(),10000); rng=np.random.default_rng(3); n=20000; R=rng.normal(float(sg['host_radius_sun']),float(sg['host_radius_err_sun']),n); k=float(sg['listed_radius_earth'])/float(sg['listed_host_radius_sun'])/109.08
-    dil=1.03 if sg['signal']=='TOI2673.01' else 1.; rp=k*R*109.08*dil*rng.normal(1,.03,n)   # 3%: depth and shape of the dip; TOI-2673 is diluted by its neighbour (about 5% of the light)
+    rows=[r for r in rd('weighed/velocities.csv') if r['tic']==sg['tic'] and r['usable']=='1']; o=star(rows,sg,(),10000); rng=np.random.default_rng(3); n=20000; R=rng.normal(float(sg['host_radius_sun']),float(sg['host_radius_err_sun']),n); own=sg.get('size_ratio'); k=float(own) if own else float(sg['listed_radius_earth'])/float(sg['listed_host_radius_sun'])/109.08; ek=float(sg['size_ratio_err'])/k if own else .03
+    dil=1.03 if sg['signal']=='TOI2673.01' else 1.; rp=k*R*109.08*dil*rng.normal(1,ek,n)   # size ratio measured from the TESS dips if stars.csv has one (see size-check/), else the TOI list with 3%; TOI-2673 is diluted by its neighbour (about 5% of the light)
     if sg['signal']=='TOI2673.01':
         x,C,j=two(rows,sg); D=rng.multivariate_normal(x,C,n); M=rng.normal(float(sg['host_mass_sun']),float(sg['host_mass_err_sun']),n); m=companion_mass(float(sg['period_d']),D[:,0],M,0)*317.83*1047.57; m2=companion_mass(D[:,3],D[:,2],M,0)*317.83*1047.57; a,b,c=q(D[:,0]*1000); o.update(K_m_s='%.1f'%b,K_err='%.1f'%((c-a)/2)); a,b,c=q(m); o.update(second_signal='P %.3f +- %.3f d, K %.1f +- %.1f m/s, minimum mass %.1f +- %.1f Earths, crosses at BJD %.2f +- %.2f, extra scatter %.0f m/s'%(x[3],C[3,3]**.5,1000*x[2],1000*C[2,2]**.5,m2.mean(),m2.std(),x[4],C[4,4]**.5,1000*j))
     else:

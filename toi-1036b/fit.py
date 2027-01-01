@@ -2,8 +2,8 @@
 import csv,sys; sys.path.insert(0,'code'); import numpy as np; from orbit import basis,grid
 P,T0=3.779521254959044,2457000+2292.606770847394   # RAVEN (Lafarga et al. 2026), BJD
 Ms,eMs=1.06,.05                                     # star, Suns: PASTA III (Sun et al. 2026) gives 1.060 (1.047 to 1.077); error raised to 5% for model differences
-Rs,eRs=1.13,.05                                     # between PASTA III (1.08) and RAVEN/Gaia (1.176)
-k,ek=.04898,.0011                                   # planet/star radius ratio, RAVEN
+Rs,eRs=1.176,.059                                   # TESS Input Catalog, as RAVEN; PASTA III gives 1.08, but the dips last too long for that (see size-check/). Was 1.13 until 1 Jan 2027
+k,ek=.0494,.0010                                    # planet/star radius ratio, measured by Avi Agola; RAVEN .0490, our own fit .0492
 R=list(csv.DictReader(open('toi-1036b/harps_velocities.csv'))); f=lambda c:np.array([float(r[c]) for r in R]); t=f('BJD'); rng=np.random.default_rng(1036); J=np.geomspace(.1,30,60); D=1/365.25
 def post(t,v,s,P=P,T0=T0,ecc=True,n=40000):
     """Exact sampling on a grid of eccentricity, orientation and extra scatter; K and the zero point solved exactly. Prior on e: Beta(1.03,13.6)-like, (1-e)^12.6."""

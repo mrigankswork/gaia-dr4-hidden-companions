@@ -5,3 +5,5 @@ velocities_tmp/
 .DS_Store
 post_*.npy
 HARPS_RVBank_ver02.csv
+size-check/tess/
+size-check/*.npy

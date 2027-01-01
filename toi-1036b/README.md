@@ -2,7 +2,7 @@
 
 1 January 2027. No professional astronomer has checked this yet.
 
-TOI-1036 b is a known transiting planet with no published mass that we could find. The public HARPS velocities of its star give one: **28.6 ± 2.7 Earth masses**. With a radius of about 6.0 ± 0.3 Earths, its density is about 0.7 g/cm³, close to Saturn's. The planet circles a star much like the Sun every 3.78 days.
+TOI-1036 b is a known transiting planet with no published mass that we could find. The public HARPS velocities of its star give one: **28.6 ± 2.7 Earth masses**. With a radius of about 6.3 ± 0.3 Earths, its density is about 0.6 g/cm³, a little below Saturn's. The planet circles a star much like the Sun every 3.78 days.
 
 ![Velocity orbit and blind period search](../figures/toi1036b.png)
 
@@ -12,8 +12,8 @@ TOI-1036 b is a known transiting planet with no published mass that we could fin
 | Star's velocity swing K | **11.3 ± 1.0 m/s** | this work, 23 nights of HARPS |
 | Planet mass | **28.6 ± 2.7 Earths** | this work |
 | Eccentricity | below 0.10 (95%), with a prior that favours round orbits | this work |
-| Planet radius | 6.0 ± 0.3 Earths | radius ratio 0.0490 ± 0.0011 from RAVEN, star radius 1.13 ± 0.05 Suns |
-| Density | 0.72 (0.60 to 0.86) g/cm³ | this work |
+| Planet radius | 6.3 ± 0.3 Earths (corrected, was 6.0) | radius ratio 0.0494 ± 0.0010 by Avi Agola, star radius 1.176 ± 0.059 Suns; see [size-check/](../size-check/) |
+| Density | 0.62 (0.52 to 0.75) g/cm³ (corrected, was 0.72) | this work |
 | Star | 1.06 ± 0.05 Suns, about 4.5 billion years old | PASTA III (Sun et al. 2026), mass error enlarged to 5% |
 
 ## What was known, and what is new
@@ -44,9 +44,9 @@ The same search covered all open TESS candidates with at least 6 nights in the b
 
 ## What could still be wrong
 
-- The star's radius is uncertain: published values run from 1.08 to 1.18 Suns. That moves the planet's radius from 5.8 to 6.3 Earths and its density from about 0.8 to 0.6.
+- The star's radius is uncertain: published values run from 1.08 to 1.18 Suns. The length of the dips favours the larger value, so we use 1.176. With 1.08 the planet would be 5.8 Earths wide and its density about 0.8.
 - What is left after the orbit is removed correlates with the colour of the velocity signal (CRX, r = +0.53, p = 0.01, one of 10 such tests). Star spots may add a little to the 3 m/s of extra scatter.
-- An unrelated star 2.1 magnitudes fainter lies 5.6″ away (Gaia). It is too far to enter the HARPS fibre, so the mass is safe, but TESS cannot separate the two. We used the published radius and did not check how it corrects for that light.
+- An unrelated star 2.1 magnitudes fainter lies 5.6″ away (Gaia). It is too far to enter the HARPS fibre, so the mass is safe, but TESS cannot separate the two. That star and a few others add 17 to 20% to the light. The radius ratio is corrected for this, and three separate fits agree (0.0490, 0.0492 and 0.0494).
 - 23 nights are enough for a mass but not to exclude further planets.
 
 ## Run it
