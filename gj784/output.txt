@@ -1,0 +1,38 @@
+ALL VELOCITIES: 162 nightly values on 119 nights
+  period 6.65855 +- 0.00036 d, swing 4.94 +- 0.68 m/s, at least 10.3 +- 1.4 Earths
+  HARPS 2004-2013             39 nights  6.03 +- 1.46
+  ESPRESSO to June 2019        6 nights  5.14 +- 2.34
+  ESPRESSO from August 2019   25 nights  3.00 +- 1.57
+  HARPS 2023-2024             46 nights  5.27 +- 1.17
+  NIRPS 2023-2024             46 nights  4.79 +- 1.53
+  fitted together: 19.98 d: 1.39 +- 0.64, 9.99 d: 0.73 +- 0.64, 6.66 d: 4.79 +- 0.68
+ESPRESSO TEST (rules/espresso-prediction.md)
+  swing along the predicted curve 4.20 +- 1.37 m/s, 8 of 2,000 random periods as good: PASS
+TEST A, CRIRES+ (PREDICTION.md): 32 nights
+  swing along the predicted curve 1.02 +- 1.42 m/s, 2.5 joint errors from 4.94: UNDECIDED
+  random periods and phases as good: 510 of 2,000
+  without 17 August 2021:  swing along the predicted curve 2.01 +- 1.26 m/s, 2.1 joint errors from 4.94: UNDECIDED
+  every night with the same weight:  swing along the predicted curve 2.40 +- 1.23 m/s, 1.8 joint errors from 4.94: UNDECIDED
+  a swing of 4.94 +- 0.68 is 14 times less likely than one of 2.5, and 19 times less likely than none
+TEST B, Gaia DR4 brightness (PREDICTION.md): 37 visits
+  strongest period 21.15 d (53% of the scatter), 3 of 2,000 shuffled series as strong: FOR the planet
+  brightness swing at 21.15 d: 3.49 +- 0.54 parts per thousand
+  brightness swing at 19.98 d: 0.66 +- 0.79 parts per thousand
+  comparison star 6668063587491208576 (G 7.45): strongest 12.64 d, 95 of 200 shuffles as strong, scatter 1.1
+  comparison star 6670895207889684096 (G 7.00): strongest 16.40 d, 109 of 200 shuffles as strong, scatter 3.8
+  comparison star 6671830548687877760 (G 7.41): strongest 11.28 d, 120 of 200 shuffles as strong, scatter 0.8
+  comparison star 6671957473561394048 (G 7.35): strongest 13.23 d, 142 of 200 shuffles as strong, scatter 0.9
+  comparison star 6672525440036300416 (G 7.45): strongest 13.66 d, 118 of 200 shuffles as strong, scatter 18.9
+  comparison star 6672790486762670976 (G 7.24): strongest 19.39 d, 87 of 200 shuffles as strong, scatter 1.2
+  comparison star 6675475429733436672 (G 7.42): strongest 11.27 d, 155 of 200 shuffles as strong, scatter 2.0
+  comparison star 6680036513203406848 (G 6.95): strongest 14.07 d, 60 of 200 shuffles as strong, scatter 4.1
+  comparison star 6680049088867710976 (G 7.32): strongest 12.30 d, 151 of 200 shuffles as strong, scatter 0.9
+  comparison star 6684388552024940544 (G 7.16): strongest 27.14 d, 91 of 200 shuffles as strong, scatter 2.8
+  comparison star 6686387326725297536 (G 7.19): strongest 19.06 d, 67 of 200 shuffles as strong, scatter 7.8
+  comparison star 6686494494749974784 (G 7.40): strongest 14.65 d, 152 of 200 shuffles as strong, scatter 1.0
+  comparison star 6686495044505784960 (G 7.46): strongest 17.49 d, 13 of 200 shuffles as strong, scatter 0.8
+57 CANDIDATES
+verdict               NOT SEEN  SEEN  UNDECIDED
+nasa_planet                                    
+not on the NASA list        11     7         11
+on the NASA list             0    18         10

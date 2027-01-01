@@ -24,6 +24,14 @@ HD 38283 b has been listed since 2011 as a giant planet on a one-year orbit that
 
 It came out of a wider test. We took **175 published planets** and looked for each one in HARPS data taken after its discovery. Of the 105 with a clear answer, **102 are still there**, and the other three had already been revised by other teams. [audit/](audit/) has every verdict, and the control that failed first.
 
+## A planet candidate 20 light years away, tested four more times: GJ 784 b
+
+In 2019 a team listed a possible planet with a 6.66-day orbit around the red dwarf GJ 784. We put it through four tests with the rules written first. **It passed two and two were undecided, one of them leaning against it.** The star moved on time in 31 unused ESPRESSO nights. Gaia DR4 shows that the star spins in 21.15 days, not the 19.98 days that the simplest star-spot explanation needs. But CRIRES+ velocities at 2.3 micrometres show a smaller swing than a planet should give. If it is a planet, it weighs at least 10.3 ± 1.4 Earths. It is a plausible candidate, **not proven**.
+
+[gj784/](gj784/) has the data, the odds and the limits. It also has the same kind of check for 56 other candidates from that study: 11 of the 57 signals do not show up in newer data.
+
+![Velocity of GJ 784 over one orbit, and the swing in each data set](figures/gj784.png)
+
 ## Two planets weighed from public spectra: HD 22946
 
 HD 22946 (TOI-411) is a bright, Sun-like star with three known planets. Only upper limits on their weights had been published, as far as we can find. Public ESPRESSO spectra from 104 nights give **6.6 ± 1.0 Earths for planet c and 13.1 ± 1.7 for planet d**, and a hint of 3.4 ± 0.8 for planet b. A second AI model got the same answer without seeing ours. [hd22946/](hd22946/) has the data, the fit and the limits.
