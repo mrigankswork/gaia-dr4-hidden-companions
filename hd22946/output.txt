@@ -1,0 +1,11 @@
+104 nights {'E19b': np.int64(91), 'E18': np.int64(13)}
+official velocities (DACE)        b K 1.27+-0.31, 3.4+-0.8 Earths   c K 1.88+-0.28, 6.6+-1.0 Earths   d K 2.18+-0.29, 13.1+-1.7 Earths
+  first half                      b K 1.11+-0.41, 2.9+-1.1 Earths   c K 1.75+-0.38, 6.2+-1.4 Earths   d K 2.14+-0.39, 12.9+-2.3 Earths
+  second half                     b K 1.42+-0.50, 3.8+-1.3 Earths   c K 2.06+-0.46, 7.3+-1.6 Earths   d K 2.25+-0.51, 13.6+-3.0 Earths
+ESO header velocities             b K 1.21+-0.32, 3.2+-0.8 Earths   c K 1.86+-0.29, 6.6+-1.0 Earths   d K 2.16+-0.30, 13.0+-1.8 Earths
+our own template matching         b K 1.27+-0.33, 3.4+-0.9 Earths   c K 1.78+-0.31, 6.3+-1.1 Earths   d K 2.29+-0.31, 13.8+-1.9 Earths
+with star noise (GP)              b K 1.27+-0.30, 3.4+-0.8 Earths   c K 1.89+-0.29, 6.7+-1.0 Earths   d K 2.19+-0.29, 13.2+-1.8 Earths
+b mass 3.4 (2.6 to 4.2) Earths   density 7.3 (5.5 to 9.3) g/cm3
+c mass 6.6 (5.6 to 7.7) Earths   density 2.9 (2.4 to 3.4) g/cm3
+d mass 13.1 (11.4 to 14.9) Earths   density 4.1 (3.5 to 4.7) g/cm3
+wrong orbits with a swing as significant, of 20000: b 0, c 0, d 0

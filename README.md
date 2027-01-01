@@ -24,6 +24,12 @@ HD 38283 b has been listed since 2011 as a giant planet on a one-year orbit that
 
 It came out of a wider test. We took **175 published planets** and looked for each one in HARPS data taken after its discovery. Of the 105 with a clear answer, **102 are still there**, and the other three had already been revised by other teams. [audit/](audit/) has every verdict, and the control that failed first.
 
+## Two planets weighed from public spectra: HD 22946
+
+HD 22946 (TOI-411) is a bright, Sun-like star with three known planets. Only upper limits on their weights had been published, as far as we can find. Public ESPRESSO spectra from 104 nights give **6.6 ± 1.0 Earths for planet c and 13.1 ± 1.7 for planet d**, and a hint of 3.4 ± 0.8 for planet b. A second AI model got the same answer without seeing ours. [hd22946/](hd22946/) has the data, the fit and the limits.
+
+![How hard each planet of HD 22946 pulls on its star](figures/hd22946.png)
+
 ## Two planets with the same mass, built differently: HD 108236
 
 HD 108236 is a bright, Sun-like star with five known planets. Public velocities from three telescopes give its two inner planets the same mass, **4.7 ± 0.4 and 4.8 ± 0.6 Earths**. One is as dense as rock. The other is a third wider, so it must hold a hydrogen layer or a lot of water. Rough masses had been published before; these are the first above 5 sigma that we could find. One of our five rules was badly designed and failed, and [hd108236/](hd108236/) explains it.
