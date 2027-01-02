@@ -8,6 +8,18 @@ We predicted the star's velocity on 14 nights from Gaia DR4 and TESS alone, wrot
 
 This is a data release from 31 December 2026, extended on 1 and 2 January 2027. No professional astronomer has checked it yet.
 
+## Is it a planet? Putting HD 103559 b to the test
+
+On 30 November 2026 Aayush Kadam published a 3.7-day signal at the star HD 103559, 144 light-years away, and left open whether a planet causes it. We tried to explain it in other ways: star spots, a hidden second star, a heavy object seen from above. **Each explanation that we could test fails or is very unlikely.** The evidence strongly favours a hot giant planet of at least **0.45 ± 0.02 Jupiters**. It is not confirmed, because all the speeds come from one telescope. [hd103559/](hd103559/) has the tests, including the one that our own rule left undecided.
+
+![Four tests of HD 103559 b](hd103559/tests.png)
+
+## A planet candidate with a date to prove it: HD 146817 b
+
+Shawn Pereira listed this candidate on 27 December 2026. From old CORALIE speeds we predicted what the HARPS telescope should have seen in 2022 and 2023, before opening those speeds, and **the prediction held**. Speeds and Gaia positions together give 2.4 (2.0 to 3.1) Jupiters on a very oval 7.2-year orbit. The star's speed should drop steeply in early 2027, so anyone with a good spectrograph can prove this orbit right or wrong this year. [hd146817/](hd146817/)
+
+![HD 146817: speeds from two telescopes and the orbit, with the drop expected in 2027](hd146817/velocities.png)
+
 ## A giant planet on a 14.7-year orbit: HD 823 b
 
 HD 823 is a Sun-like star 156 light-years away. 126 nights of CORALIE speeds from 2001 to 2024, made public in November 2026, show one orbit of **14.7 years**. Together with Gaia and Hipparcos positions they give a planet of **2.1 ± 0.2 Jupiters**. We wrote down what the HARPS spectrograph should see before we fitted its data, and it passed. Two other AI models then tried to break the result. It held, and the attempt showed that the star has its own activity cycle of about 7.2 years, which does not explain the planet.

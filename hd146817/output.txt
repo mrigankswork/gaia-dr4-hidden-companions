@@ -1,0 +1,3 @@
+CORALIE, 152 nights: chi-squared 838 without a planet, 139 with one. Period 2657 days, e 0.63, swing 35.4 m/s, minimum mass 1.95 Jupiters (star 1.07 Suns)
+HARPS, 78 nights never used in the fit: size of the predicted rise 1.22 +- 0.08 (1 = as predicted), scatter left 2.4 m/s
+largest speed near MJD 61400, then a fall of 52 m/s between 1 February and 1 August 2027

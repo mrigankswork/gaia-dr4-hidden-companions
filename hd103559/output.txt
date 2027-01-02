@@ -1,0 +1,15 @@
+1. 218 nights, 2003 to 2025. best period between 1.2 and 20 days: 3.6790 d
+   swing 61.2 m/s; blue 61.0, red 61.5; blue / red = 0.991 +- 0.028
+   minimum mass 0.45 Jupiters for a star of 0.96 Suns
+   fwhm swing at the same period: 3.5 m/s
+   bisector swing at the same period: 2.4 m/s
+2. brightness, half swings in per cent, by TESS sector
+   sector 11: 9.1-day spin 0.36, 3.679-day wave 0.090
+   sector 37: 9.1-day spin 0.71, 3.679-day wave 0.079
+   sector 38: 9.1-day spin 0.35, 3.679-day wave 0.098
+   sector 64: 9.1-day spin 0.28, 3.679-day wave 0.041
+   sector 65: 9.1-day spin 0.41, 3.679-day wave 0.022
+   sector 99: 9.1-day spin 0.88, 3.679-day wave 0.071
+   a steady 3.679-day wave in all sectors: 0.013 +- 0.032
+3. circle on the sky, one way round: 9 micro-arcsec, below 24 (95 %): companion below 24 Jupiters if seen from above
+3. circle on the sky, the other way: 8 micro-arcsec, below 23 (95 %): companion below 23 Jupiters if seen from above

@@ -1,0 +1,12 @@
+# HD 103559: does the star dim the way a spot would have to? Plan, written before any TESS brightness data were opened by us
+Why: the red team (Astra) planted a cool-spot signal and it also passed our colour rule. So the colour test alone does not exclude spots. Known before writing: Kadam (Zenodo 24685239) used four TESS sectors and reports no convincing transit. We have not seen any TESS light curve or any statement about brightness changes at 3.68 days.
+**Idea.** A dark or bright patch makes a fake speed swing of at most about f x v/2 to f x v, where f is the share of the light it takes away and v the spin speed of the surface. With K = 61 m/s and v <= 12.5 km/s (a star of 0.907 Suns turning once in 3.679 days) the patch must change the brightness by at least 61/12500 = 0.49 % (half swing, conservative: RV < f v at every moment). At v = 5 km/s (9.1-day spin) it must be at least 1.2 %. Brightness half swing A for such a patch at the same period: at least about 0.25 % (the patch is hidden half of the time; fundamental of a half-rectified cosine is f/2).
+**Data.** All TESS sectors with 2-minute or 200-s/10-min/30-min light curves of TIC matching HD 103559 (SAP and PDCSAP if SPOC; otherwise QLP or our own pixel sums). Quality flag 0. Speeds were measured from 2003 to 2025, and the swing was steady, so spots would have to be there in every TESS sector.
+**Fit.** For every sector: sine at 3.6791 d and, separately, at 7.358 d (spot pair), together with a straight line per orbit (half sector). Errors from the scatter of 0.5-day bins. SAP is used as well as PDCSAP because PDCSAP can remove slow changes.
+**Rule.**
+- SPOT EXCLUDED: half swing at 3.679 d and at 7.358 d both below 0.10 % in at least two sectors and in the mean of all sectors (phase tied by the speed orbit, quadratures included).
+- SPOT POSSIBLE: half swing above 0.25 % in the mean of the sectors.
+- Otherwise UNDECIDED.
+**Positive control.** We expect the spin (9.1 d or 4.6 d) to show in TESS. Report whether it does.
+**Injection.** A 0.25 % sine at 3.679 d put into the SAP light curve must come back at 0.20 to 0.30 %.
+**Transit.** Fold at 3.67913 d; time of transit from the speed orbit (with e = 0 and with the fitted e). A Jupiter-size planet would give about 1.2 %. Report the deepest box of 2 to 3.5 h within +-0.15 of the phase, and its errors. Not finding one is no argument against the planet (chance of a transit about 9 %).
