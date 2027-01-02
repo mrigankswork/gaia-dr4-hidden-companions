@@ -56,7 +56,7 @@ David Latham and the TRES team took spectra of several of these stars and wrote 
 - **TOI-5241**: about five Jupiters from two spectra (2022).
 - **TOI-5195**: less than half a Jupiter from two spectra (2022). We find a little more.
 
-For TOI-6175, TOI-3875, TOI-3830 and TOI-3812 we found no earlier estimate. We looked on 2 January 2027 at arXiv, the NASA Exoplanet Archive, ExoFOP, exoplanet.eu, orbitlight, Erik Roske's list, GitHub, Sciscape and Skydex.
+For TOI-6175, TOI-3875, TOI-3830 and TOI-3812 we found no earlier estimate. We looked on 2 January 2027 at arXiv, the NASA Exoplanet Archive, ExoFOP, exoplanet.eu, orbitlight, Edward Roske's list, GitHub, Sciscape and Skydex.
 
 ## Files
 `python recheck.py` repeats the table and the tests in a second; `output.txt` is what we got. `data/` has every speed (full light, blue, red, line shape), `planets.csv`, `controls.csv` with the 71 known planets, and `tres_check.csv`. `plans/` has the rules we wrote before grading.

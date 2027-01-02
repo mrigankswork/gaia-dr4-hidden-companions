@@ -55,7 +55,7 @@ Both use the same eight nights. Our swing is the same in blue (77 ± 9) and red 
 - We found no earlier weight for TOI-6409 b, TOI-6596 b and TOI-6440 b on 2 January 2027 (arXiv, NASA Exoplanet Archive, ExoFOP, DataCite, GitHub, Sciscape, Skydex, and now orbitlight). The teams that took the data probably have their own.
 
 ## Checked against others: three weights that were published before ours
-We measured three more planets and then found them in [Erik Roske's list](https://github.com/ERoske/planet-brown-dwarf-candidates) of 26 December 2026; TOI-347 b was already in orbitlight in October 2026. **The credit for these weights is theirs.** Our numbers agree:
+We measured three more planets and then found them in [Edward Roske's list](https://github.com/ERoske/planet-brown-dwarf-candidates) of 26 December 2026; TOI-347 b was already in orbitlight in October 2026. **The credit for these weights is theirs.** Our numbers agree:
 
 | | Before us | This work |
 |---|---|---|
@@ -75,7 +75,7 @@ We measured three more planets and then found them in [Erik Roske's list](https:
 ## Data and credit
 - **HARPS** at ESO La Silla, programmes 114.27NN (TOI-6409), 112.261U (TOI-6596), 112.25YE (TOI-6440), 110.2460 (TOI-4262), 0105.C-0095 and 106.216H (TOI-829), 108.22A8, 106.21ER, 109.239V and 110.23YQ (TOI-2339), 0103.C-0874 (TOI-347), 0100.C-0847 and 0102.C-0414 (TOI-3430). Spectra from the ESO Science Archive; TOI-829 and TOI-2339 from DACE, University of Geneva.
 - **Planet candidates, periods and radii:** the TESS mission (NASA) and the TESS Follow-up Observing Program (ExoFOP), whose observers also followed the dips of all four from the ground.
-- **Earlier weights:** orbitlight by the Hugging Face user phanerozoic (TOI-347, TOI-4262), Erik Roske (TOI-347, TOI-829, TOI-2339).
+- **Earlier weights:** orbitlight by the Hugging Face user phanerozoic (TOI-347, TOI-4262), Edward Roske (TOI-347, TOI-829, TOI-2339).
 - **Other notes:** TOI-2339 was also found by Marco Montalto. TOI-3430 was first a WASP candidate.
 - **TOI-6440:** David Latham's note on ExoFOP (February 2024) already had a swing of about 103 m/s from 17 TRES spectra, with a scatter of 96 m/s. Our value agrees.
 - **Comparison planets:** NASA Exoplanet Archive, 2 January 2027. **Star data:** TESS Input Catalog, Gaia (ESA).
