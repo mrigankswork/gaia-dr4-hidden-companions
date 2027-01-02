@@ -1,0 +1,10 @@
+# all known planet hosts x Exopost (planet-mass companion that matches no known planet) x HARPS RVBank nights
+import pandas as pd,numpy as np; from scipy.spatial import cKDTree
+import os; SC=os.environ['EXO_DATA_ROOT']; n=pd.read_csv('nasa_all.csv'); n['host']=n.pl_name.str.replace(r' [b-z]$','',regex=True)
+x=pd.read_parquet(SC+'/prior/exo/gt5.parquet'); u=lambda r,d:np.c_[np.cos(np.radians(d))*np.cos(np.radians(r)),np.cos(np.radians(d))*np.sin(np.radians(r)),np.sin(np.radians(d))]
+T=cKDTree(u(x.ra,x.dec)); h=n.drop_duplicates('host'); r,k=T.query(u(h.ra,h.dec)); ok=r*206265<15; h=h[ok].assign(k=k[ok]); B=pd.read_csv('../rvbank/HARPS_RVBank_ver02.csv',usecols=['target','ra','dec','BJD'],low_memory=False); B['night']=np.floor(B.BJD-.2); b=B.groupby('target').agg(ra=('ra','median'),dec=('dec','median'),nights=('night','nunique'),t0=('BJD','min'),t1=('BJD','max')).reset_index()
+b['ra']=pd.to_numeric(b.ra,errors='coerce'); b['dec']=pd.to_numeric(b.dec,errors='coerce'); b=b.dropna(subset=['ra','dec']).reset_index(drop=True); Tb=cKDTree(u(b.ra,b.dec)); L=[]
+for _,s in h.iterrows():
+    e=x.iloc[s.k]; p=n[n.host==s.host]; a=p.pl_orbsmax.fillna((p.pl_orbper/365.25)**(2/3)).values; far=np.nanmin(abs(np.log(e.top_sep_au_50/a))) if np.isfinite(a).any() else np.nan; d,j=Tb.query(u(s.ra,s.dec)[0]); q=b.iloc[j] if d*206265<40 else None
+    L.append(dict(host=s.host,p=e.top_p_exist,m=e.top_mass_mjup_50,a=e.top_sep_au_50,far=far,M=e.m_pri_msun_50,plx=e.parallax_dr4,g=e.g_mag_dr4,tgt=q.target if q is not None else '',nights=q.nights if q is not None else 0,span=(q.t1-q.t0)/365.25 if q is not None else 0,known='; '.join('%s %.0fd %.2fMJ'%(y.pl_name[-1],y.pl_orbper,y.pl_bmassj) for y in p.itertuples()),id=e.gaia_dr4_id))
+L=pd.DataFrame(L); print('hosts in Exopost',len(L)); q=L[(L.p>.6)&L.m.between(.2,40)&(L.far>.35)].sort_values('nights',ascending=False); print('with unexplained planet-mass companion',len(q),'with >=12 HARPS nights',(q.nights>=12).sum()); pd.set_option('display.width',230,'display.max_colwidth',70); print(q.round(2).drop(columns=['id']).head(60).to_string(index=False)); q.to_csv('exo/hosts2.csv',index=False)

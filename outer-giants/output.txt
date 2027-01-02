@@ -1,0 +1,12 @@
+HD216770: 207 nights. chi-squared with the known planet only 581, with an outer companion 183
+   b: 116.1 days, e 0.19, swing 20.5 m/s
+   c: 15905.9 days, e 0.36, swing 16.7 m/s
+HD128356: 121 nights. chi-squared with the known planet only 348, with an outer companion 131
+   b: 290.7 days, e 0.65, swing 52.1 m/s
+   c: 40000.0 days, e 0.42, swing 37.4 m/s  (at the edge of the allowed range)
+HD44219: 64 nights. chi-squared with the known planet only 802, with an outer companion 39
+   b: 472.6 days, e 0.46, swing 17.0 m/s
+   c: 6446.6 days, e 0.31, swing 37.5 m/s
+HD190647: 57 nights. chi-squared with the known planet only 109, with an outer companion 15
+   b: 870.5 days, e 0.14, swing 27.4 m/s
+   c: 3502.3 days, e 0.26, swing 18.2 m/s

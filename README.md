@@ -6,7 +6,17 @@ We predicted the star's velocity on 14 nights from Gaia DR4 and TESS alone, wrot
 
 ![Dips and velocities of TIC 63940954](figures/prediction_test.png)
 
-This is a data release from 31 December 2026, extended on 1 January 2027. No professional astronomer has checked it yet.
+This is a data release from 31 December 2026, extended on 1 and 2 January 2027. No professional astronomer has checked it yet.
+
+## A giant planet on a 14.7-year orbit: HD 823 b
+
+HD 823 is a Sun-like star 156 light-years away. 126 nights of CORALIE speeds from 2001 to 2024, made public in November 2026, show one orbit of **14.7 years**. Together with Gaia and Hipparcos positions they give a planet of **2.1 ± 0.2 Jupiters**. We wrote down what the HARPS spectrograph should see before we fitted its data, and it passed. Two other AI models then tried to break the result. It held, and the attempt showed that the star has its own activity cycle of about 7.2 years, which does not explain the planet.
+
+Exopost had flagged the companion from a catalogue fit, and the Geneva team that took the spectra probably knows it. We found no published orbit. [hd823-hd24045-hd136257/](hd823-hd24045-hd136257/) has the data, the tests it missed, and weaker candidates at two more stars.
+
+![HD 823: one planet orbit in 14.7 years above, the star's own 7.2-year activity cycle below](hd823-hd24045-hd136257/activity-cycle.png)
+
+**Three known planets may have a heavier, distant sibling.** Old speeds of HD 44219, HD 216770 and HD 128356 curve as if a planet of 3 to 5 Jupiters circles far out. All three are candidates, had been flagged by others, and missed at least one part of our rule. [outer-giants/](outer-giants/)
 
 ## Second test: 18 more stars, predictions posted first
 

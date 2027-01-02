@@ -1,0 +1,9 @@
+HD 823: 126 nights, chi2 672 without a planet, 191 with one: 5303 d, e 0.50, swing 28.7 m/s, at least 1.95 Jupiters
+   HARPS: 48 nights, CORALIE orbit predicts -4.9 m/s per year, measured -4.6 +- 0.8
+   NIRPS: 43 nights, CORALIE orbit predicts -4.9 m/s per year, measured -1.9 +- 2.9
+HD 24045: 44 nights, chi2 133 without a planet, 57 with one: 1470 d, e 0.65 (poorly known), swing 25.7 m/s, at least 0.97 Jupiters
+HD 136257: 88 nights, chi2 1493 without a planet, 431 with one planet
+   two planets, inner near 415: chi2 93; inner 415.4 d, e 0.41, 30.5 m/s, at least 1.09 Jupiters; outer 5949 d, 54 m/s
+   two planets, inner near 837: chi2 218; inner 832.7 d, e 0.70, 30.2 m/s, at least 1.06 Jupiters; outer 6680 d, 697 m/s
+   two planets, inner near 207: chi2 229; inner 207.3 d, e 0.19, 18.7 m/s, at least 0.57 Jupiters; outer 6333 d, 71 m/s
+   two planets, inner near 334: chi2 255; inner 327.4 d, e 0.14, 21.4 m/s, at least 0.76 Jupiters; outer 6227 d, 57 m/s
