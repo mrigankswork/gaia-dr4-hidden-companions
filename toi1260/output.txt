@@ -1,0 +1,21 @@
+change in m/s                                       4900-5350 A     5350-5900 A     6000-6900 A   (errors: scatter between strips)
+TOI-1260, March to May, raw                          97.2 +-  6.7   104.7 +-  6.4    98.7 +-  7.5   mean  100.4
+the Sun, March to May                                13.6 +-  1.4    16.9 +-  1.5    -3.4 +-  2.2   mean   11.9
+TOI-1260, March to May, corrected                    75.1 +-  6.7    79.3 +-  6.4    93.6 +-  7.5   mean   81.8
+TOI-1260, March to June, raw                         95.3 +- 18.1   106.3 +- 17.2    63.7 +- 18.6   mean   89.5
+TOI-1260, March to June, corrected with stars        59.3 +- 18.1    73.2 +- 17.2    54.1 +- 18.6   mean   62.7
+controls across the service mission, minus the Sun (11 Feb to 17/18 May):
+  GJ 380 (K7), February to May                       -4.8 +-  1.1    -3.7 +-  1.2    -1.9 +-  2.7   mean   -3.7
+  GJ 380 (K7), February to June                      24.2 +-  1.1    16.5 +-  2.0     9.6 +-  2.0   mean   17.4
+  GJ 414 B (M1), February to May                      0.3 +-  1.8    -2.5 +-  2.1   -10.2 +-  1.6   mean   -4.3
+  TOI-1184 (K, faint), February to May               -9.5 +-  3.9   -11.6 +-  4.5    -4.1 +-  6.0   mean   -9.0
+  TOI-1184 (K, faint), February to June               9.9 +-  7.1     2.7 +-  7.9     1.9 +- 10.5   mean    5.6
+  HD 166620 (K2), 28 February to June                35.9 +-  1.3    32.2 +-  1.4    -0.7 +-  3.2   mean   26.5
+  scatter of these six: 14 m/s
+  not in the rule: HD 127334, 28 February to May     28.0 +-  1.3    28.7 +-  1.5     9.6 +-  3.1   mean   24.1
+  not in the rule: HD 9407, 19 February to June      14.6 +-  2.2    10.2 +-  2.8     1.4 +-  4.5   mean   10.3
+HD 32147 minus the Sun, February to 7 March           1.5 +-  1.2     1.4 +-  1.2    -3.0 +-  1.4   mean    0.3
+jump of TOI-1260: 82 +- 20 m/s, 4.2 times its error
+ln Bayes factor, Gaia orbit against no change, error 20 m/s: 5.2
+ln Bayes factor, Gaia orbit against no change, error 30 m/s: 1.6
+share of Gaia-only forecasts at least this large: 1.5 %
