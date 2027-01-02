@@ -40,18 +40,30 @@ It also adds something that Gaia alone cannot give. Gaia fixes only the smallest
 6. **The oval inner orbit shows in the crossing itself.** It is short. On a round orbit the star would need 2.55 ± 0.23 g/cm³, far too dense for a Sun-like star (the Sun has 1.41). On the oval orbit it comes out at 1.17 ± 0.11.
 7. **A star in disguise?** A planet moves all colours alike, a hidden star does not. We measured blue and red light separately. The inner swing is 232 ± 5 m/s in blue and 231 ± 4 in red. The outer swing is 99 ± 2% and 101 ± 1% of the value in the table. The shape of the lines follows neither body (−2 ± 5 m/s and 0 ± 2%), a speckle image shows no neighbour down to 5 magnitudes at 1 arcsecond, and even and odd crossings are equally deep. A heavier star on an orbit seen from above would need a tilt that Gaia excludes, and even without Gaia the speeds and crossing times keep the companion below 20 Jupiters (97.5%).
 
+8. **A blind repeat gives the same system.** GPT-6.3 Astra got the speeds, Gaia's raw positions and the crossing times without the name of the star or our results, and wrote its own code:
+
+| | Ours | Blind repeat |
+|---|---|---|
+| Inner planet (Jupiters) | 2.44 ± 0.13 | 2.47 (2.36 to 2.57) |
+| Outer companion (Jupiters) | 12.8 (12.0 to 13.7) | 12.3 (11.5 to 13.1) |
+| Outer orbit (days) | 1,295 ± 10 | 1,284 (1,269 to 1,298) |
+| Shape, inner and outer | 0.425 and 0.50 | 0.426 and 0.503 |
+| True tilt | 21° (13 to 31) | 21° (13 to 32) |
+
+None of its 1,999 shuffles did as well as the real data, for the speeds and for the positions alike.
+
 ## When to look
 The two bodies come close again around **27 November 2027**. The crossings should run about 1.4 minutes early in June and July 2027 and 1.1 minutes late at the end of November: a jump of 2.5 minutes within five months, which a good ground telescope can see. The dip is 1.1% deep, and from the northern half of the world the star never sets. `data/predicted_transits_2019_2028.csv` has every crossing. New speeds would test the orbit too: between January and late November 2027 the star's speed should fall by about 450 m/s.
 
 ## What is not settled
 - **No astronomer has reviewed this.**
 - **The speeds cover 363 days, 28% of the outer orbit.** Gaia covers more than one whole orbit, which is why the two together are so much tighter.
-- **One NEID spectrum is left out.** The archive itself flags it. It is 87 m/s off. With it, the scatter that remains is about 33 m/s instead of 8; the companion stays.
-- **Timing is a weak witness alone.** The shifts are about as large as the error of one crossing. All 30 together prefer the predicted orbit (chi-square 41 for a regular clock, 15 for the orbit).
+- **One NEID spectrum is left out.** The archive itself flags it. It is 87 m/s off (105 in the blind repeat). With it, the scatter that remains is about 33 m/s instead of 8; the companion stays.
+- **Timing is a weak witness alone.** The shifts are about as large as the error of one crossing. All 30 together prefer the predicted orbit (chi-square 41 for a regular clock, 15 for the orbit), but a regular clock alone would look this bad in 1 of 20 cases.
 - **Hiding nights and predicting them** worked well for spring 2025 (three nights missed by 10 m/s) but says little for 2024, where the prediction is loose.
 - The tilt assumes that the planet crosses just above or just below the middle of the star. We tried both.
 - The weights rise and fall with the star's mass (5% for 0.08 Suns).
-- This is the work of AI models: Claude Opus 5.6, and GPT-6.3 Astra for the first sight of the companion in the speeds. A blind repeat by a second model is planned and will be reported here. Models working on the same data are not independent confirmation.
+- This is the work of AI models: Claude Opus 5.6, and GPT-6.3 Astra for the first sight of the companion in the speeds. Models working on the same data are not independent confirmation.
 
 ## Who did what before us
 - **The crossing planet** was found by the TESS team. The public list [orbitlight](https://huggingface.co/datasets/phanerozoic/orbitlight) validated it statistically, and RAVEN (Lafarga and others, 2026) rated it a high-probability planet. orbitlight had also noticed that a round orbit does not fit the NEID speeds.
