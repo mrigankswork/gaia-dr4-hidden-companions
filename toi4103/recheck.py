@@ -57,3 +57,7 @@ for dn in (0,45,90,135,180):
 b3=least_squares(lambda x:np.r_[rs(x[:12]),timing(times(*full(x[:12]),x[12]))],np.r_[b2.x,8.],bounds=(np.r_[lo,-90],np.r_[hi,90]),x_scale=np.r_[[1]*8,10,.1,.1,50,10],diff_step=1e-3,max_nfev=8)
 q,e1,m1,mo=show(b3.x[:12],'   all three together:'); z=timing(times(*full(b3.x[:12]),b3.x[12])); print('   transit times: chi2 %.1f; tilt between the orbits %.0f deg (best fit; the range is in README.md)'%(z@z,np.degrees(np.arccos(np.cos(r(88.95))*np.cos(r(q[4]))+np.sin(r(88.95))*np.sin(r(q[4]))*np.cos(r(b3.x[12]))))))
 np.savetxt(D/'best_fit.txt',np.r_[q,b3.x[8:]],header='parallax a omega node i e P Tp | K1 sqrt(e)cos(w) sqrt(e)sin(w) zero | node difference')
+# --- 4. the same two orbits in blue light, red light and in the shape of the lines (speeds that we measured ourselves from the public files)
+tp=periastron(P1,T1,e1,np.arctan2(b3.x[10],b3.x[9])); X=np.c_[np.ones(len(t)),wave(t,P1,tp,e1,np.arctan2(b3.x[10],b3.x[9])),outer(q)]
+for name,col,k in (('blue half','blue_ms',1.5),('red half','red_ms',1.5),('line shape','line_shape_ms',2)):
+    w=1/np.hypot(k*s,8)**2; C=np.linalg.inv((X*w[:,None]).T@X); b=C@((X*w[:,None]).T@v[col].values); z=max(1,np.sqrt((((v[col].values-X@b)**2*w).sum())/(len(t)-3))); print('4. %-10s: inner swing %4.0f +- %.0f m/s; outer swing %4.0f +- %.0f %% of the value above'%(name,b[1],z*C[1,1]**.5,100*b[2],100*z*C[2,2]**.5))
