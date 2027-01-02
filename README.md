@@ -8,6 +8,12 @@ We predicted the star's velocity on 14 nights from Gaia DR4 and TESS alone, wrot
 
 This is a data release from 31 December 2026, extended on 1 and 2 January 2027. No professional astronomer has checked it yet.
 
+## A planet suggested in 2019 shows up in a second telescope: GJ 3822 b
+
+GJ 3822 is a red dwarf 66 light-years away. In 2019 Tuomi et al. suggested a planet there from 66 nights with one telescope, on an orbit of 514 to 778 days. Nobody had confirmed it. **We found the same signal in 153 public nights of HARPS-N that they did not use.** One orbit takes **632 (628 to 638) days**, and the planet weighs at least **64 ± 9 Earths**, between Neptune and Saturn. Gaia limits it to half a Jupiter. All colours show it equally, and none of 3,150 made-up stars with spots and no planet came as far. Two of our tests missed their mark, and the page says which. A different planet suggested at this star in 2022, with a 25-day orbit, is not seen. [gj3822/](gj3822/) has the speeds, code, rules and a blind check by a second AI model.
+
+![GJ 3822: fifteen years of speeds with one orbit, both telescopes folded, and made-up stars without a planet](gj3822/GJ-3822.png)
+
 ## A doubted giant planet, supported by public Keck spectra: TOI-1260
 
 Three small planets cross this orange dwarf. In December 2026 the Gaia team listed a possible giant far outside them, but wrote that it could be spurious, because the star's known speeds showed no trend. **Speeds able to test it were already public.** Keck spectra from 2025 show the star's speed rising by **82 ± 20 m/s** in ten weeks. Six quiet stars changed by 27 m/s at most across the same months. One orbit fits Gaia, Keck and the older speeds: **2.9 (2.6 to 3.3) Jupiters, 4.2 years, clearly oval**. A blind repeat by a second AI model agrees. This is support, not proof: there are only three nights, the spectrograph was serviced between them, and our first rule for success was not met. **In spring 2027 the star should be about 125 m/s slower**, so it can be checked now. [toi1260/](toi1260/)

@@ -1,0 +1,5 @@
+both telescopes: 219 nights, best period 634 days, swing 7.0 +- 0.8 m/s, gain over "no planet" 21.3
+   smallest weight 66 Earths for a star of 0.58 Suns (round orbit)
+   the 25.15-day planet suggested in 2022: gain 1.0 alone, 0.6 next to the 632-day orbit, swing there 0.6 +- 0.5 m/s
+HARPS alone: 66 nights, best period 619 days, swing 6.3 +- 1.4 m/s, gain over "no planet" 6.5
+HARPS-N alone: 153 nights, best period 642 days, swing 7.5 +- 1.0 m/s, gain over "no planet" 18.0
