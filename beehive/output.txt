@@ -1,0 +1,4 @@
+JS 142, observatory speeds (71 nights): gain 18.6 over spots only; 76.4 days, swing 24.7 +- 2.8 m/s, at least 0.49 Jupiters
+JS 142, second method (71 nights): gain 19.7 over spots only; 76.4 days, swing 26.8 +- 2.8 m/s, at least 0.53 Jupiters
+JS 196, observatory speeds (73 nights): gain 43.3 over spots only; 42.0 days, swing 37.4 +- 2.6 m/s, at least 0.58 Jupiters; 113.5 days, swing 36.5 +- 2.1 m/s, at least 0.79 Jupiters
+JS 196, second method (69 nights): gain 44.4 over spots only; 42.0 days, swing 41.4 +- 2.5 m/s, at least 0.64 Jupiters; 113.4 days, swing 40.3 +- 2.2 m/s, at least 0.87 Jupiters

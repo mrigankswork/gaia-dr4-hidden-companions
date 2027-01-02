@@ -8,6 +8,12 @@ We predicted the star's velocity on 14 nights from Gaia DR4 and TESS alone, wrot
 
 This is a data release from 31 December 2026, extended on 1 and 2 January 2027. No professional astronomer has checked it yet.
 
+## Giant planets in the Beehive cluster: two at JS 196, probably one at JS 142
+
+The Beehive is a cluster of stars born together about 650 million years ago. As far as we know, only three giant planets had been found there from the speeds of their stars. In 349 stars of the public HARPS-N archive, two Beehive stars stand out. **JS 196 has two giant planets, on orbits of 42.0 and 113.8 days, of at least 0.69 ± 0.05 and 0.83 ± 0.06 Jupiters.** JS 142 probably has one, at 76.3 days and at least 0.50 ± 0.06 Jupiters. Young stars have big spots that can fake a planet, so we made thousands of stars with spots only, turning as fast as Kepler saw the real ones turn: none of 4,722 came near JS 196, one of 5,023 reached JS 142. The signals are the same in all colours, with two ways to measure the speeds, and in a blind check by a second AI model. All speeds come from one telescope, and no astronomer has reviewed this. **JS 196 should speed up by about 140 m/s between 22 February and 24 April 2027**, so it can be checked now. [beehive/](beehive/) has the speeds, code, rules and everything that is not settled.
+
+![Three orbits with the speeds as measured, each planet measured five ways, and made-up stars with spots only](beehive/beehive.png)
+
 ## A planet suggested in 2019 shows up in a second telescope: GJ 3822 b
 
 GJ 3822 is a red dwarf 66 light-years away. In 2019 Tuomi et al. suggested a planet there from 66 nights with one telescope, on an orbit of 514 to 778 days. Nobody had confirmed it. **We found the same signal in 153 public nights of HARPS-N that they did not use.** One orbit takes **632 (628 to 638) days**, and the planet weighs at least **64 ± 9 Earths**, between Neptune and Saturn. Gaia limits it to half a Jupiter. All colours show it equally, and none of 3,150 made-up stars with spots and no planet came as far. Two of our tests missed their mark, and the page says which. A different planet suggested at this star in 2022, with a 25-day orbit, is not seen. [gj3822/](gj3822/) has the speeds, code, rules and a blind check by a second AI model.

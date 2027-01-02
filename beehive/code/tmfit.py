@@ -1,0 +1,7 @@
+import sys,numpy as np,pandas as pd,warnings; warnings.filterwarnings('ignore'); key,NM,Ps,rot=sys.argv[1],sys.argv[2],[float(x) for x in sys.argv[3].split(',')],float(sys.argv[4]); sys.argv=['x',key]; exec(open('gpper.py').read().split('z0s=[')[0].replace('2<z[3]<60','%f<z[3]<%f'%(rot-.5,rot+.5)))
+d=pd.read_csv(f'tm_{NM}.csv'); d['nt']=np.floor(d.bjd-2400000).astype(int); d=d[abs(d.v-d.v.median())<300]; q=d.groupby('nt').apply(lambda g:pd.Series(dict(t=g.bjd.mean()-2400000,v=np.average(g.v,weights=1/g.e**2),s=1/np.sqrt((1/g.e**2).sum())))).reset_index(); x=[]
+for a,b in zip(q.t,q.v):
+    k=np.argmin(abs(t-a)); x.append(v[k] if abs(t[k]-a)<.6 else np.nan)
+x=np.array(x); m=np.isfinite(x); print(NM,'nights',len(q),'difference to the observatory speeds: rms %.1f m/s, correlation %.3f'%((q.v-x)[m].std(),np.corrcoef(q.v[m],x[m])[0,1]))
+t,v,s=q.t.values,q.v.values,np.hypot(q.s.values,1.); B=np.ones((len(t),1)); nn=n; n=len(t); D=t[:,None]-t[None]; BB=B@B.T*1e6; v=v-np.median(v)
+z0s=[np.array([.5,np.log(v.std()),np.log(20),rot,-.6]),np.array([.5,2.5,3.3,rot,0.])]; m0=fit((),z0s); m1=fit(tuple(Ps),z0s+[m0.x]); L=ch(m1.x); X=solve_triangular(L,np.column_stack([v]+[f(TAU*(t-57000)/p) for p in Ps for f in(np.cos,np.sin)]),lower=True); M=X[:,1:]; C_=np.linalg.inv(M.T@M); th=C_@(M.T@X[:,0]); print('   gain %.1f'%(m0.fun-m1.fun),' | '.join('P %.1f K %.1f+-%.1f ph %.2f'%(Ps[j],np.hypot(*th[2*j:2*j+2]),np.sqrt(np.trace(C_[2*j:2*j+2,2*j:2*j+2])/2),np.arctan2(th[2*j+1],th[2*j])/TAU) for j in range(len(Ps))))
