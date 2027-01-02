@@ -1,7 +1,24 @@
-41 systems, 600,000 years each; middle and 68% range
-  tilt now (deg)                 23 (17.2 to 31.19)
-  least oval                     0.3603 (0.3235 to 0.3705)
-  most oval                      0.4702 (0.4452 to 0.5104)
-  most oval when started round   0.03829 (0.0325 to 0.04442)
-  years per cycle                7500 (6410 to 1.456e+04)
-  share of round starts that reach 0.4: 0.024
+draws seed 1 : 90 systems, 400,000 years each; middle and 68% range
+  tilt now (deg)       22.39 (15.86 to 30.73)
+  least oval           0.361 (0.3241 to 0.372)
+  most oval            0.4618 (0.4445 to 0.5037)
+  years per cycle      7547 (6349 to 1.818e+04)
+  least oval of all: 0.289; systems that pass through a nearly round shape (below 0.1): 0 of 90
+draws seed 2 : 90 systems, 400,000 years each; middle and 68% range
+  tilt now (deg)       21.42 (14.62 to 29.09)
+  least oval           0.3617 (0.3366 to 0.373)
+  most oval            0.4591 (0.4387 to 0.4978)
+  years per cycle      8337 (6154 to 1.884e+04)
+  least oval of all: 0.281; systems that pass through a nearly round shape (below 0.1): 0 of 90
+draws seed 3 : 90 systems, 400,000 years each; middle and 68% range
+  tilt now (deg)       21.18 (12.63 to 29.15)
+  least oval           0.3622 (0.3407 to 0.3722)
+  most oval            0.4608 (0.4333 to 0.5035)
+  years per cycle      8248 (6374 to 2.353e+04)
+  least oval of all: 0.272; systems that pass through a nearly round shape (below 0.1): 0 of 90
+tilted seed 1 : 60 systems, 400,000 years each; middle and 68% range
+  tilt now (deg)       42.7 (35.45 to 53.63)
+  least oval           0.2485 (0.04148 to 0.3439)
+  most oval            0.5738 (0.4569 to 0.7964)
+  years per cycle      9302 (7200 to 1.359e+04)
+  least oval of all: 0.009; systems that pass through a nearly round shape (below 0.1): 14 of 60

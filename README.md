@@ -10,7 +10,7 @@ This is a data release from 31 December 2026, extended on 1 and 2 January 2027. 
 
 ## A hidden companion of 13 Jupiters, shown three ways: TOI-4103
 
-A giant planet crosses this Sun-like star every 12 days on an oval orbit. Gaia's new data list a possible second orbit of 3.5 years. We show that it is there: **the star's speed, the star's position and the timing of the crossings all agree on it.** The outer companion weighs **12.8 (12.0 to 13.7) Jupiters**, the inner planet **2.44 ± 0.13**, and their orbits are truly tilted by about 21°, which is rarely known. We predicted how the crossings of 2019 and 2020 should shift, wrote it down, and then measured them: 1.24 minutes predicted, 1.23 ± 0.33 seen. A blind repeat by a second AI model gives the same system. The next clear shift comes in **November 2027**. [toi4103/](toi4103/)
+A giant planet crosses this Sun-like star every 12 days on an oval orbit. Gaia's new data list a possible second orbit of 3.5 years. We show that it is there: **the star's speed, the star's position and the timing of the crossings all agree on it.** The outer companion weighs **12.8 (12.0 to 13.7) Jupiters**, the inner planet **2.44 ± 0.13**, and their orbits are truly tilted by about 21°, which is rarely known. We wrote down how the crossings of 2019 and 2020 should shift before we measured them, and the prediction passed. Crossing times measured by an outside survey follow the same orbit. A blind repeat by a second AI model gives the same system. The next clear shift comes in **November 2027**. [toi4103/](toi4103/)
 
 ![TOI-4103: speeds of the star for both bodies, the shifted crossings, and the weight from each kind of data](toi4103/TOI-4103.png)
 

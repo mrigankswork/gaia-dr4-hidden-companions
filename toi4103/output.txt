@@ -10,6 +10,12 @@
    orbit from step 2, not adjusted, orbits tilted by 165 deg: chi2 48.7
    all three together: outer companion 12.8 Jupiters, period 1296 d, oval 0.51, inclination 76 deg, swing 257 m/s | inner planet 2.47 Jupiters, oval 0.424, swing 232 m/s
    transit times: chi2 15.4; tilt between the orbits 18 deg (best fit; the range is in README.md)
+   outside survey, 33 transits it timed itself: regular clock chi2 56.0, orbit from step 2 (no timing used) 30.2; shuffled times that gain as much: 0 of 20000
+   seen from 76 deg the companion would weigh  13 Jupiters (0.012 Suns): transit times chi2 16 at best
+   seen from 30 deg the companion would weigh  25 Jupiters (0.024 Suns): transit times chi2 15 at best
+   seen from 14 deg the companion would weigh  53 Jupiters (0.050 Suns): transit times chi2 34 at best
+   seen from 10 deg the companion would weigh  74 Jupiters (0.071 Suns): transit times chi2 50 at best
+   seen from  7 deg the companion would weigh 108 Jupiters (0.103 Suns): transit times chi2 85 at best
 4. blue half : inner swing  232 +- 5 m/s; outer swing   99 +- 2 % of the value above
 4. red half  : inner swing  231 +- 4 m/s; outer swing  101 +- 1 % of the value above
 4. line shape: inner swing   -2 +- 5 m/s; outer swing   -0 +- 2 % of the value above

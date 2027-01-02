@@ -1,4 +1,4 @@
-"""TOI-4103: refit everything from the files in data/ in about a minute.  python recheck.py   (numpy, pandas, scipy, rebound)
+"""TOI-4103: refit everything from the files in data/ in about half a minute.  python recheck.py   (numpy, pandas, scipy, rebound)
 1. Does Gaia's orbit, untouched, explain the star's speeds?   2. Gaia + speeds.   3. Gaia + speeds + 30 transit times, with real gravity."""
 import numpy as np, pandas as pd, pathlib
 from scipy.optimize import least_squares
@@ -54,8 +54,22 @@ line=timing(T1+P1*np.arange(-85,85)); print('3. transit times against a straight
 def full(x): q=mu+sd*x[:8]; e1=x[9]**2+x[10]**2; K=swing(q[1],q[0],q[6],q[5],q[4]); m1=x[8]*np.sqrt(1-e1*e1)*(P1*86400/(2*np.pi*G))**(1/3)*(MSTAR*MSUN)**(2/3)/1.898e27; return q,e1,np.arctan2(x[10],x[9]),m1,mass(K,q[6],q[5],q[4])
 for dn in (0,45,90,135,180):
     z=timing(times(*full(b2.x),dn)); q=full(b2.x)[0]; tilt=np.degrees(np.arccos(np.cos(r(88.95))*np.cos(r(q[4]))+np.sin(r(88.95))*np.sin(r(q[4]))*np.cos(r(dn)))); print('   orbit from step 2, not adjusted, orbits tilted by %3.0f deg: chi2 %.1f'%(tilt,z@z))
-b3=least_squares(lambda x:np.r_[rs(x[:12]),timing(times(*full(x[:12]),x[12]))],np.r_[b2.x,8.],bounds=(np.r_[lo,-90],np.r_[hi,90]),x_scale=np.r_[[1]*8,10,.1,.1,50,10],diff_step=1e-3,max_nfev=8)
+b3=least_squares(lambda x:np.r_[rs(x[:12]),timing(times(*full(x[:12]),x[12]))],np.r_[b2.x,8.],bounds=(np.r_[lo,-90],np.r_[hi,90]),x_scale=np.r_[[1]*8,10,.1,.1,50,10],diff_step=1e-3,max_nfev=40)
 q,e1,m1,mo=show(b3.x[:12],'   all three together:'); z=timing(times(*full(b3.x[:12]),b3.x[12])); print('   transit times: chi2 %.1f; tilt between the orbits %.0f deg (best fit; the range is in README.md)'%(z@z,np.degrees(np.arccos(np.cos(r(88.95))*np.cos(r(q[4]))+np.sin(r(88.95))*np.sin(r(q[4]))*np.cos(r(b3.x[12]))))))
+# the same test on 33 transit times that an outside survey measured with its own code (Exoplanet Science Lab, GitHub user pearsonkyle)
+o=pd.read_csv(D/'outside_times.csv')
+def outside(T,y=None): W=1/o.err_min.values; B=np.c_[np.ones(len(o)),o.n]*W[:,None]; d=(o.bjd.values-pd.Series(T,np.round((T-T1)/P1).astype(int)).reindex(o.n).values)*1440*W if y is None else y; return d-B@np.linalg.lstsq(B,d,rcond=None)[0]
+clock=T1+P1*np.arange(-85,85); free=times(*full(b2.x),0.); c,f_=outside(clock),outside(free); gain=c@c-f_@f_; W=1/o.err_min.values; shift=(clock[np.round((free-T1)/P1).astype(int)+85]-free); sh=pd.Series(shift,np.round((free-T1)/P1).astype(int)).reindex(o.n).values*1440*W; rng=np.random.default_rng(1); hit=0
+for _ in range(20000): k=rng.permutation(len(o)); q1=outside(None,c[k]); q2=outside(None,c[k]+sh); hit+=q1@q1-q2@q2>=gain
+print('   outside survey, 33 transits it timed itself: regular clock chi2 %.1f, orbit from step 2 (no timing used) %.1f; shuffled times that gain as much: %d of 20000'%(c@c,f_@f_,hit))
+# a star seen almost from above? same speeds, heavier body, every direction of the nodes
+q0,e1_,w1_,m1_,_=full(b2.x)
+for i in (76,30,14,10,7):
+    m=mass(257.,1290.,.5,i); q0[4],q0[5],q0[6]=i,.5,1290.; best=1e9
+    for dn in range(0,360,20):
+        T=times(q0,e1_,w1_,m1_,m,dn); k=pd.Series(T,np.round((T-T1)/P1).astype(int)); k=k[~k.index.duplicated()].reindex(n)
+        if not k.isna().any(): d=(tr.bjd.values-k.values)*1440*w; z=d-A@np.linalg.lstsq(A,d,rcond=None)[0]; best=min(best,z@z)
+    print('   seen from %2d deg the companion would weigh %3.0f Jupiters (%.3f Suns): transit times chi2 %.0f at best'%(i,m,m/MJ,best))
 np.savetxt(D/'best_fit.txt',np.r_[q,b3.x[8:]],header='parallax a omega node i e P Tp | K1 sqrt(e)cos(w) sqrt(e)sin(w) zero | node difference')
 # --- 4. the same two orbits in blue light, red light and in the shape of the lines (speeds that we measured ourselves from the public files)
 tp=periastron(P1,T1,e1,np.arctan2(b3.x[10],b3.x[9])); X=np.c_[np.ones(len(t)),wave(t,P1,tp,e1,np.arctan2(b3.x[10],b3.x[9])),outer(q)]

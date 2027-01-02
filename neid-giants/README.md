@@ -31,7 +31,7 @@ Before trusting a new weight we weighed planets whose weight was already publish
 7. **A blind repeat agrees.** A second AI model (GPT-6.3 Astra) got the speeds without star names or our results, wrote its own rules for a grade, and used its own code. All ten swings agree with ours within the errors. Its errors are wider, because it is stricter with few nights. It did not settle TOI-3830 and TOI-3812, which we had graded "strong". **Each planet now has the lower of the two grades.**
 
 ## Why some are only "good"
-- **TOI-6175 and TOI-3875**: the swing is clear, but only four or five times its error by the stricter count.
+- **TOI-6175 and TOI-3875**: the swing is clear, but only four or five times its error by the stricter count. Before these speeds, orbitlight's automatic test had rated both as probable false alarms (97% and 94%) from the shape of the dip and the neighbourhood. A star that moves in step with the dips, by the amount a giant planet causes, speaks against that. For TOI-3875 the Keck telescope also has five public entries without values.
 - **TOI-5195**: Gaia sees its position wobble a little more than it should (RUWE 1.6), which may mean a second, unseen companion.
 - **TOI-5461**: only five nights, although a second telescope agrees.
 - **TOI-3737**: the star spins fast, so its lines are wide and the shape test is blunt. The oval shape is not secure: a round orbit gives 110 m/s.
@@ -56,7 +56,7 @@ David Latham and the TRES team took spectra of several of these stars and wrote 
 - **TOI-5241**: about five Jupiters from two spectra (2022).
 - **TOI-5195**: less than half a Jupiter from two spectra (2022). We find a little more.
 
-For TOI-6175, TOI-3875, TOI-3830 and TOI-3812 we found no earlier estimate. We looked on 2 January 2027 at arXiv, the NASA Exoplanet Archive, ExoFOP, exoplanet.eu, orbitlight, Edward Roske's list, GitHub, Sciscape and Skydex.
+For TOI-6175, TOI-3875, TOI-3830 and TOI-3812 we found no earlier estimate of the weight. We looked on 2 January 2027 at arXiv, the NASA Exoplanet Archive, ExoFOP, exoplanet.eu, orbitlight, Edward Roske's list, GitHub, Sciscape and Skydex.
 
 ## Files
 `python recheck.py` repeats the table and the tests in a second; `output.txt` is what we got. `data/` has every speed (full light, blue, red, line shape), `planets.csv`, `controls.csv` with the 71 known planets, and `tres_check.csv`. `plans/` has the rules we wrote before grading.

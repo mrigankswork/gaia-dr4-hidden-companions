@@ -1,6 +1,7 @@
 """Slow evolution of the inner orbit under the outer companion: quadrupole + octupole (Liu, Munoz & Lai 2015 potential) + general relativity. 
 python orbit_history.py check   compares it with a direct simulation (needs rebound)
-python orbit_history.py draws   runs allowed systems from data/draws_all_data.csv for 45 seconds"""
+python orbit_history.py draws 1 90   follows 90 allowed systems from data/draws_all_data.csv (seed 1), about a minute
+python orbit_history.py tilted 1 60  the same, only for tilts of 30 to 60 degrees, the edge of what is allowed"""
 import numpy as np,pandas as pd,pathlib,sys,time; from scipy.integrate import solve_ivp
 G=4*np.pi**2; C=63241.077
 def unit(i,O,w):
@@ -27,9 +28,9 @@ if __name__=='__main__':
     if sys.argv[1]=='check':
         t0=time.time(); t,E,I,tk,eo,g=run(**p,T=4e4,gr=False,n=300); tn,En=nbody(**p,T=4e4); print('t_LK %.0f yr, eps_oct %.3f, GR %.1e rad/yr, GR/LK %.2f'%(tk,eo,g,g*tk)); print('tilt now %.1f'%I[0],'secular e',E.min().round(3),E.max().round(3),'nbody e',En.min().round(3),En.max().round(3),'rms diff %.3f'%np.std(E-En),'sec %.0f'%(time.time()-t0)); print('sec',E[::30].round(3)); print('nbo',En[::30].round(3))
     else:
-        rng=np.random.default_rng(1); D=pd.read_csv(pathlib.Path(__file__).parent/'data'/'draws_all_data.csv'); O=[]; t0=time.time()
-        while time.time()-t0<45:
-            z=D.iloc[rng.choice(len(D),p=D.weight/D.weight.sum())]; q=dict(M=z.star_mass,m1=2.44*MJ,m2=z.outer_mass_mj*MJ,P1=12.27407,P2=z.outer_period_d,e1=z.inner_ecc,e2=z.outer_ecc,i1=z.inner_inclination,i2=z.inclination,w1=z.inner_omega,w2=z.outer_omega,dO=z.node_diff,T=6e5); t,E,I,tk,eo,g=run(**q); c=run(**q,e0=.02)[1]; x=E-np.median(E); O.append((z.tilt_deg,E.min(),E.max(),c.max(),6e5/max(np.sum((x[1:]>0)&(x[:-1]<=0)),1)))
-        O=np.array(O); print(len(O),'systems, 600,000 years each; middle and 68% range')
-        for n,i in (('tilt now (deg)',0),('least oval',1),('most oval',2),('most oval when started round',3),('years per cycle',4)): print('  %-30s %.4g (%.4g to %.4g)'%((n,)+tuple(np.percentile(O[:,i],[50,16,84]))))
-        print('  share of round starts that reach 0.4: %.3f'%(O[:,3]>.4).mean())
+        seed,N=int(sys.argv[2]),int(sys.argv[3]); rng=np.random.default_rng(seed); D=pd.read_csv(pathlib.Path(__file__).parent/'data'/'draws_all_data.csv'); w=D.weight.values if sys.argv[1]=='draws' else ((D.tilt_deg>30)&(D.tilt_deg<60)).values*1.; O=[]
+        for j in rng.choice(len(D),N,p=w/w.sum()):
+            z=D.iloc[j]; t,E,I,tk,eo,g=run(M=z.star_mass,m1=2.44*MJ,m2=z.outer_mass_mj*MJ,P1=12.27407,P2=z.outer_period_d,e1=z.inner_ecc,e2=z.outer_ecc,i1=z.inner_inclination,i2=z.inclination,w1=z.inner_omega,w2=z.outer_omega,dO=z.node_diff,T=4e5,n=1200); x=E-np.median(E); O.append((z.tilt_deg,E.min(),E.max(),4e5/max(np.sum((x[1:]>0)&(x[:-1]<=0)),1)))
+        O=np.array(O); print(sys.argv[1],'seed',seed,':',len(O),'systems, 400,000 years each; middle and 68% range')
+        for n,i in (('tilt now (deg)',0),('least oval',1),('most oval',2),('years per cycle',3)): print('  %-20s %.4g (%.4g to %.4g)'%((n,)+tuple(np.percentile(O[:,i],[50,16,84]))))
+        print('  least oval of all: %.3f; systems that pass through a nearly round shape (below 0.1): %d of %d'%(O[:,1].min(),(O[:,1]<.1).sum(),len(O)))
