@@ -36,12 +36,13 @@ Planet c crosses again on **5 February 2027, middle at about 16:59 UTC**, and on
 - That both dips come from one and the same planet is very likely, not proven: same depth, same length, and the speeds fit both dates. Planet b crossed in the same hours both times, which makes the two dips harder to measure.
 - The weights scale with the star's mass. With 0.97 Suns they drop by about 4%.
 - Two other AI models (GPT-6.3 Astra and Gemini 4 Neon) repeated the fit with their own code and got the same period and swing. They had been told our answer. Models working on the same data are not independent confirmation. **No astronomer has reviewed this.**
-- Teams that observe this star probably know the orbit already. We found no published period or weight on 2 January 2027 (arXiv, NASA Exoplanet Archive, ExoFOP, exoplanet.eu, DataCite, GitHub, Sciscape, Skydex). We claim no priority beyond that.
+- Louise Dyregaard Nielsen noted on ExoFOP that 14 CORALIE speeds of this star were taken in 2020 and 2021 and that a **paper is in preparation**, so that team probably knows the weights and perhaps the orbit. We found no published period or weight on 2 January 2027 (arXiv, NASA Exoplanet Archive, ExoFOP, exoplanet.eu, DataCite, GitHub, Sciscape, Skydex). We claim no priority beyond that.
+- The weights above use 1.03 Suns for both planets. With the TESS catalog's 1.08 Suns, Gemini 4 Neon gets 0.74 Jupiters and 32 Earths; with Gaia's 0.97, 0.69 and 30.
 
 ## Files
 `python3 recheck.py` repeats every step above in a few seconds from the two files in `data/`; `output.txt` is what we got. `figure.py` draws the picture. `plans/PLAN.md` is the rule written before the dates were compared (kept on our computer, so the time cannot be checked from outside).
 
 ## Data and credit
 - HARPS at ESO La Silla, programmes 0105.C-0095(A) and 106.216H.001; speeds from the DACE database of the University of Geneva.
-- TESS (NASA, MAST). Planet b: TESS, validated by Lafarga et al. 2026 (MNRAS 548, ag512). TOI-941.02, the crossing of 2025: the TESS team. The crossing of 2018, the list of 44 periods and the radius of c: Andrii Zahorodnii (Sciscape, 9 November 2026, "A second TESS transit of TOI-941.02 in Sector 5 limits its period to 44 values").
+- TESS (NASA, MAST). Planet b: TESS, validated by Lafarga et al. 2026 (MNRAS 548, ag512). TOI-941.02, the crossing of 2025: the TESS team. The crossing of 2018, the list of 44 periods and the radius of c: Andrii Zahorodnii (Sciscape, 9 November 2026, "A second TESS transit of TOI-941.02 in Sector 5 limits its period to 44 values"). Zahorodnii also checked that the 2025 dip comes from the same spot on the sky as the dips of planet b, and worked out how to tell the 44 periods apart by observing.
 - Gaia (ESA).

@@ -14,6 +14,12 @@ TESS saw something large cross the star TOI-941 only twice, seven years apart. T
 
 ![TOI-941: speeds of the star for both planets, the choice of period, and both crossings seen by TESS](toi941/TOI-941.png)
 
+## Four giant planets weighed: TOI-6409 b, TOI-6596 b, TOI-6440 b and TOI-4262 b
+
+TESS had listed these four as planet candidates, known by size but not by weight. We measured public HARPS spectra of the four stars. All of them move back and forth in step with the dips, and the weights are **1.34, 0.37, 1.0 and 0.78 Jupiters**. We found no earlier weight for any of them. TOI-6409 b is one of the widest planets known, with a 37-hour year. TOI-6596 b is a light giant on a 26-day orbit around a fairly bright star. TOI-4262 b rests on six nights only. [giants-weighed/](giants-weighed/) has all the speeds and limits, two weights that Erik Roske published first and we can confirm, and two candidates that failed our checks.
+
+![Speeds of four stars along the orbit, and the four planets among those already weighed](giants-weighed/giants.png)
+
 ## Is it a planet? Putting HD 103559 b to the test
 
 On 30 November 2026 Aayush Kadam published a 3.7-day signal at the star HD 103559, 144 light-years away, and left open whether a planet causes it. We tried to explain it in other ways: star spots, a hidden second star, a heavy object seen from above. **Each explanation that we could test fails or is very unlikely.** The evidence strongly favours a hot giant planet of at least **0.45 ± 0.02 Jupiters**. It is not confirmed, because all the speeds come from one telescope. [hd103559/](hd103559/) has the tests, including the one that our own rule left undecided.
