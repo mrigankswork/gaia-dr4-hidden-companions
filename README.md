@@ -20,6 +20,12 @@ GJ 3822 is a red dwarf 66 light-years away. In 2019 Tuomi et al. suggested a pla
 
 ![GJ 3822: fifteen years of speeds with one orbit, both telescopes folded, and made-up stars without a planet](gj3822/GJ-3822.png)
 
+## A brown dwarf that circles its star the way the star spins: TOI-503 b
+
+TOI-503 b weighs about 54 Jupiters and circles a hot, fast-spinning star every 3.7 days. Public Keck spectra of one crossing show its shadow moving across the star with the spin. **Its orbit is tilted by +1° ± 4° against the star, so no tilt that we can see.** We found no earlier measurement. A second AI model repeated it without seeing the first result and got +1.0° ± 2.4°. It is one night only, and the observing team probably works on it. [toi503/](toi503/)
+
+![The crossing to scale, the shadow of the brown dwarf moving with the spin, and the tilt measured several ways](toi503/TOI-503.png)
+
 ## A doubted giant planet, supported by public Keck spectra: TOI-1260
 
 Three small planets cross this orange dwarf. In December 2026 the Gaia team listed a possible giant far outside them, but wrote that it could be spurious, because the star's known speeds showed no trend. **Speeds able to test it were already public.** Keck spectra from 2025 show the star's speed rising by **82 ± 20 m/s** in ten weeks. Six quiet stars changed by 27 m/s at most across the same months. One orbit fits Gaia, Keck and the older speeds: **2.9 (2.6 to 3.3) Jupiters, 4.2 years, clearly oval**. A blind repeat by a second AI model agrees. This is support, not proof: there are only three nights, the spectrograph was serviced between them, and our first rule for success was not met. **In spring 2027 the star should be about 125 m/s slower**, so it can be checked now. [toi1260/](toi1260/)
