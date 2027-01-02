@@ -1,0 +1,27 @@
+1. Speeds alone, no transit time given for the outer planet
+   period 50.65 d (one error: 50.60 to 50.75), size 38.5 m/s, extra scatter 0.6 m/s (with the inner planet alone: 30.0)
+   predicted crossing near December 2018: BJD 2458456.5, TESS saw 2458457.75 (-1.3 d apart, orbit number -16)
+   predicted crossing near December 2025: BJD 2461039.6, TESS saw 2461037.54 (2.1 d apart, orbit number 35)
+2. Every period that the two crossings allow, (T2-T1)/n, with the crossing time imposed
+   n = 51: 50.5841 d, log-likelihood gain 52.8
+   n = 48: 53.7456 d, log-likelihood gain 34.5
+   n = 56: 46.0677 d, log-likelihood gain 28.1
+   n = 54: 47.7739 d, log-likelihood gain 27.3
+   n = 59: 43.7253 d, log-likelihood gain 24.4
+   lead of the best value: factor 9e+07
+3. Weights (circular orbits)
+   TOI-941 b: K = 9.8 +- 0.9 m/s, 32 +- 3 Earths
+   TOI-941 c: K = 38.4 +- 0.9 m/s, 226 Earths = 0.71 Jupiters
+   own_velocity_ms, 18 nights: b 10.8, c 37.7 m/s
+   own_blue_ms, 18 nights: b 10.6, c 36.7 m/s
+   own_red_ms, 18 nights: b 11.5, c 39.7 m/s
+   inner planet: shuffled nights that do as well: 0 of 1000
+4. TESS at the crossing times of a 50.5841-day orbit
+   orbit 0, sector 5: 9 points, dip 0.69 %
+   orbit 51, sector 98: 10 points, dip 0.81 %
+5. Next crossings (middle, barycentric time TDB; length about 7.4 hours)
+    05 Feb 2027 17:04 BJD 2461442.211
+    28 Mar 2027 07:05 BJD 2461492.795
+    17 May 2027 21:06 BJD 2461543.379
+    07 Jul 2027 11:07 BJD 2461593.964
+    27 Aug 2027 01:08 BJD 2461644.548

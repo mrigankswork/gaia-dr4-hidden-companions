@@ -8,6 +8,12 @@ We predicted the star's velocity on 14 nights from Gaia DR4 and TESS alone, wrot
 
 This is a data release from 31 December 2026, extended on 1 and 2 January 2027. No professional astronomer has checked it yet.
 
+## The hidden orbit of a giant planet, found: TOI-941 c
+
+TESS saw something large cross the star TOI-941 only twice, seven years apart. That left 44 possible orbits. Public speeds from the HARPS telescope pick one: **50.584 days**. From the speeds alone we could tell when the planet should have crossed the star, and it matches both dates. The system has **a giant of 0.72 ± 0.04 Jupiters and an inner planet of 31 ± 4 Earths**, and we found no earlier weight for either planet. The next crossing is on **5 February 2027**, so anyone with a small telescope can test this. [toi941/](toi941/)
+
+![TOI-941: speeds of the star for both planets, the choice of period, and both crossings seen by TESS](toi941/TOI-941.png)
+
 ## Is it a planet? Putting HD 103559 b to the test
 
 On 30 November 2026 Aayush Kadam published a 3.7-day signal at the star HD 103559, 144 light-years away, and left open whether a planet causes it. We tried to explain it in other ways: star spots, a hidden second star, a heavy object seen from above. **Each explanation that we could test fails or is very unlikely.** The evidence strongly favours a hot giant planet of at least **0.45 ± 0.02 Jupiters**. It is not confirmed, because all the speeds come from one telescope. [hd103559/](hd103559/) has the tests, including the one that our own rule left undecided.
