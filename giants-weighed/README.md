@@ -37,7 +37,7 @@ Our first version, posted earlier the same day, missed some public nights becaus
 |---|---|---|
 | TOI-6440 b | 7 | **pass**: six of seven within the expected scatter; one (27 January 2024) is 137 m/s off |
 | TOI-6409 b | 1 | **pass**: 191 m/s seen, 180 predicted |
-| TOI-347 b | 1 | **pass**: −69.6 m/s seen, −69.2 predicted |
+| TOI-347 b | 1 | **pass**: −69.6 m/s seen, −69.2 predicted (we had already seen this night in an older data set, so this is a check of the method, not a blind test) |
 | TOI-4262 b | 2 | undecided: both nights are higher than predicted, by 17 and 32 m/s |
 | TOI-6596 b | 1 | undecided: −9 m/s seen, −15 predicted |
 
