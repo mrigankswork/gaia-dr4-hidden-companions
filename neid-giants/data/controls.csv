@@ -1,0 +1,72 @@
+id,pi,nights,ours_ms,ours_error,published_ms,published_error,ratio,z,sig,ref
+TOI-4463.01,Samuel Yee,6,108.705,2.827,108.7,3.3,1.0,0.001,38.454,Yee et al. 2023
+TOI-1725.01,"Joshua Winn,Shreyas Vi",30,215.111,7.322,226.4,4.1,0.95,-1.345,29.377,Chakrabarty & Sengupt
+TOI-2570.01,Samuel Yee,7,111.516,3.951,111.2,6.9,1.003,0.04,28.225,Yee et al. 2022
+TOI-530.01,"Caleb Canas,Jessica Li",13,88655.488,975.051,66.5,14.1,1333.165,90.846,20.149,Gan et al. 2022
+TOI-1199.01,Ashley Chontos,7,24.764,1.424,27.5,2.1,0.9,-1.078,17.39,Serrano Bell et al. 2024<
+TOI-1181.01,Ashley Chontos,7,148.082,8.946,146.0,2.0,1.014,0.227,16.553,Saunders et al. 2024
+TOI-4137.01,Samuel Yee,6,154.732,9.65,156.0,17.0,0.992,-0.065,16.035,Yee et al. 2022
+TOI-1298.01,Ashley Chontos,8,30.966,1.958,33.6,1.6,0.922,-1.042,15.812,Polanski et al. 2024
+TOI-3819.01,Samuel Yee,6,137.381,9.924,131.0,20.0,1.049,0.286,13.844,Yee et al. 2023
+TOI-1296.01,Ashley Chontos,6,33.685,2.49,35.0,1.1,0.962,-0.483,13.527,Polanski et al. 2024
+TOI-2145.01,"Ashely Chontos,Ashley ",10,339.393,28.58,370.7,6.4,0.916,-1.069,11.875,Polanski et al. 2024
+TOI-4492.01,Samuel Yee,6,699.336,69.201,712.8,6.7,0.981,-0.194,10.106,Lillo-Box et al. 2026
+TOI-4087.01,Samuel Yee,7,94.118,10.311,90.0,17.0,1.046,0.207,9.128,Yee et al. 2023
+TOI-3757.01,"Shubham Kanodia,Suvrat",15,50.717,5.764,49.24,5.07,1.03,0.192,8.798,Kanodia et al. 2022
+TOI-6016.01,Samuel Yee,7,192.639,23.091,125.0,8.0,1.541,2.768,8.343,Ehrhardt et al. 2024
+TOI-2796.01,Samuel Yee,7,53.654,6.808,50.0,11.0,1.073,0.282,7.881,Yee et al. 2023
+TOI-2587.01,Samuel Yee,10,21.432,3.601,22.7,5.4,0.944,-0.195,5.952,Yee et al. 2023
+TOI-2064.01,Songhu Wang,49,32.141,5.848,30.1,1.6,1.068,0.337,5.496,Almenara et al. 2022
+TOI-3894.01,Samuel Yee,6,65.963,12.504,96.0,16.0,0.687,-1.479,5.275,Schulte et al. 2024
+TOI-4145.01,Samuel Yee,8,58.807,11.193,57.0,17.0,1.032,0.089,5.254,Yee et al. 2023
+TOI-2580.01,Samuel Yee,6,61.676,12.319,70.0,8.0,0.881,-0.567,5.007,Ehrhardt et al. 2024
+TOI-5573.01,Shubham Kanodia,14,57.499,12.765,47.9,7.8,1.2,0.642,4.505,Fernandes et al. 2025
+TOI-3688.01,Samuel Yee,8,25672.75,1361.863,119.0,11.0,215.737,18.763,4.05,Yee et al. 2023
+TOI-3714.01,"Caleb Canas,Shubham Ka",9,148.203,36.958,169.0,6.0,0.877,-0.555,4.01,Ca&ntilde;as et al. 2022<
+TOI-5110.01,Songhu Wang,6,128.317,33.239,218.4,13.0,0.588,-2.524,3.86,Heidari et al. 2025
+TOI-4468.01,"Juliette Becker,Robert",13,97.699,27.261,89.4,3.9,1.093,0.301,3.584,Livesey et al. 2026
+TOI-2014.01,"Chelsea Huang,William ",31,154.768,45.682,38.0,12.0,4.073,2.472,3.388,Wang et al. 2025
+TOI-1439.01,Ashley Chontos,7,6.012,1.896,7.0,1.0,0.859,-0.461,3.17,Polanski et al. 2024
+TOI-603.01,Ashley Chontos,6,10.499,3.317,8.0,1.4,1.312,0.694,3.165,Lillo-Box et al. 2026
+TOI-1294.01,Ashley Chontos,8,26.763,9.435,23.4,1.3,1.144,0.353,2.837,Polanski et al. 2024
+TOI-1247.01,"Ian Crossfield,Thomas ",32,1.849,0.669,1.66,0.49,1.114,0.228,2.766,Polanski et al. 2024
+TOI-1842.01,"Ashely Chontos,Ashley ",8,10.523,3.831,21.7,1.9,0.485,-2.614,2.747,Polanski et al. 2024
+TOI-1836.01,Ashley Chontos,7,8.419,3.223,7.5,1.8,1.123,0.249,2.612,Heidari et al. 2025
+TOI-1266.02,"Andrea Lin,Jessica Lib",101,3.333,1.295,1.23,0.34,2.71,1.571,2.575,Cloutier et al. 2024
+TOI-1468.01,"Andrea Lin,Lin,Lubin,S",11,319.986,125.13,2.12,0.57,150.937,2.54,2.557,Meier Vald&eacute;s et al
+TOI-1266.01,"Andrea Lin,Jessica Lib",101,3.209,1.323,2.17,0.34,1.479,0.761,2.426,Cloutier et al. 2024
+TOI-2019.01,Ashley Chontos,8,4.511,1.895,7.97,0.95,0.566,-1.632,2.38,Polanski et al. 2024
+TOI-1420.01,Shreyas Vissapragada,15,9.419,4.338,8.5,1.3,1.108,0.203,2.171,Yoshida et al. 2023
+TOI-1898.01,"Ashely Chontos,Ashley ",7,17.463,8.442,22.9,1.1,0.763,-0.639,2.069,Polanski et al. 2024
+TOI-6054.02,Thomas Beatty,31,1.552,0.765,2.53,0.55,0.614,-1.037,2.028,Kroft et al. 2025
+TOI-5789.01,Thomas Beatty,14,2.292,1.137,1.56,0.15,1.469,0.638,2.016,Bonomo et al. 2026
+TOI-4602.01,Thomas Beatty,7,1.938,0.974,2.39,0.4,0.811,-0.429,1.989,Di Maio et al. 2026
+TOI-1726.02,"Jason Wright,Rachel Fe",64,7.97,4.09,3.737,0.926,2.133,1.009,1.949,Mallorqu&iacute;n et al. 
+TOI-6054.01,Thomas Beatty,31,1.478,0.811,3.87,0.51,0.382,-2.497,1.822,Kroft et al. 2025
+TOI-2443.01,Angelle Tanner,9,2.527,1.584,1.74,0.4,1.452,0.482,1.596,Naponiello et al. 2025
+TOI-1268.01,"Ashely Chontos,Jiayin ",47,7.781,5.184,31.7,2.5,0.245,-4.156,1.501,&Scaron;ubjak et al. 2022
+TOI-4127.01,"Arvind Gupta,Suvrath M",13,164.002,54.543,159.6,3.0,1.028,0.081,1.498,Mireles et al. 2025
+TOI-123.01,Songhu Wang,6,93.687,64.755,96.5,6.0,0.971,-0.043,1.447,Jofr&eacute; et al. 2025<
+TOI-3984.01,"Shubham Kanodia,Songhu",8,13.825,12.832,27.7,5.4,0.499,-0.997,1.077,Ca&ntilde;as et al. 2023<
+TOI-5071.01,"Angelle Tanner,Stefans",8,35.756,34.606,10.6,3.0,3.373,0.724,1.033,Barrag&aacute;n et al. 20
+TOI-5734.01,Thomas Beatty,6,4.101,4.598,3.9,1.1,1.051,0.042,0.892,Filomeno et al. 2026
+TOI-4481.01,"Caleb Canas,Shubham Ka",9,1.334,2.078,2.25,0.2,0.593,-0.439,0.642,Palle et al. 2023
+TOI-2013.01,"Andrea Lin,Lin,Shubham",23,2.809,4.615,1.77,0.44,1.587,0.224,0.609,Beard et al. 2022
+TOI-1773.01,"Mahadevan,Suvrath Maha",13,11.669,19.758,6.02,0.24,1.938,0.286,0.591,Bourrier et al. 2018
+TOI-4860.01,"Shubham Kanodia,Suvrat",9,24.562,139.19,98.9,1.3,0.248,-0.534,0.176,Almenara et al. 2024
+TOI-1468.02,"Andrea Lin,Lin,Lubin,S",11,1520.036,147.0,3.16,0.48,481.024,10.319,0.053,Meier Vald&eacute;s et al
+TOI-2431.01,Gudmundur Stefansson,7,0.037,7.142,8.2,2.1,0.004,-1.097,0.005,Ta&#x219; et al. 2026
+TOI-5398.01,"Jiayin Dong,Samuel Yee",18,-0.923,12.354,15.7,1.5,-0.059,-1.336,-0.075,Mantovan et al. 2024
+TOI-1736.01,"Ashley Chontos,Joshua ",23,-4.653,25.664,4.01,0.44,-1.16,-0.338,-0.181,Polanski et al. 2024
+TOI-7513.01,Corey Beard,14,-0.747,3.217,3.63,0.92,-0.206,-1.308,-0.232,Barros et al. 2017
+TOI-1469.01,"Jack Lubin,Lubin",9,-34.056,103.247,2.381,0.075,-14.303,-0.353,-0.33,B&eacute;trisey et al. 20
+TOI-5556.01,Joshua Winn,23,-8.111,18.303,3.66,0.2,-2.216,-0.643,-0.443,Naponiello et al. 2026
+TOI-3785.01,"Jessica Libby-roberts,",10,-11.294,20.486,9.24,2.68,-1.222,-0.994,-0.551,Powers et al. 2023
+TOI-2076.01,"Andrew Vanderburg,Gudm",16,-7.42,13.392,5.2,2.7,-1.427,-0.924,-0.554,Polanski et al. 2024
+TOI-1799.01,"Ian Crossfield,Thomas ",49,-0.326,0.536,1.4,0.6,-0.233,-2.145,-0.609,Polanski et al. 2024
+TOI-1411.01,Angelle Tanner,7,-3.025,3.995,1.55,0.93,-1.951,-1.115,-0.757,Polanski et al. 2024
+TOI-1726.01,"Jason Wright,Rachel Fe",64,-3.741,4.309,7.412,0.0,-0.505,-2.588,-0.868,Mallorqu&iacute;n et al. 
+TOI-5398.02,"Jiayin Dong,Samuel Yee",18,-17.662,13.135,4.1,1.7,-4.308,-1.643,-1.345,Mantovan et al. 2024
+TOI-1469.02,"Jack Lubin,Lubin",9,-11.463,6.65,1.697,0.075,-6.755,-1.979,-1.724,B&eacute;trisey et al. 20
+TOI-1135.01,"Jiayin Dong,Songhu Wan",20,-26.12,14.15,8.0,4.7,-3.265,-2.288,-1.846,Dugan et al. 2025
+TOI-3629.01,Shubham Kanodia,6,-11717.183,1380.755,45.0,4.0,-260.382,-8.519,-8.486,Ca&ntilde;as et al. 2022<

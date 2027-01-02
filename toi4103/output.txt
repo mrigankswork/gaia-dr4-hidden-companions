@@ -1,0 +1,12 @@
+1. inner planet only                 leftover scatter  177 m/s, chi2 5962.8 for 17 nights
+1. plus Gaia's orbit, not adjusted   leftover scatter   31 m/s, chi2  178.8 for 17 nights
+1. the same orbit upside down        leftover scatter  330 m/s, chi2 20355.6 for 17 nights
+2. Gaia + speeds: outer companion 12.7 Jupiters, period 1296 d, oval 0.50, inclination 76 deg, swing 255 m/s | inner planet 2.46 Jupiters, oval 0.424, swing 232 m/s
+3. transit times against a straight line: chi2 41.3 for 30 transits
+   orbit from step 2, not adjusted, orbits tilted by  13 deg: chi2 15.9
+   orbit from step 2, not adjusted, orbits tilted by  46 deg: chi2 21.1
+   orbit from step 2, not adjusted, orbits tilted by  90 deg: chi2 57.0
+   orbit from step 2, not adjusted, orbits tilted by 133 deg: chi2 63.4
+   orbit from step 2, not adjusted, orbits tilted by 165 deg: chi2 48.7
+   all three together: outer companion 12.8 Jupiters, period 1296 d, oval 0.51, inclination 76 deg, swing 257 m/s | inner planet 2.47 Jupiters, oval 0.424, swing 232 m/s
+   transit times: chi2 15.4; tilt between the orbits 18 deg (best fit; the range is in README.md)

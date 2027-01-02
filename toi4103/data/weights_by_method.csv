@@ -1,0 +1,6 @@
+method,mass,low,high,data
+Gaia's published orbit,12.9,10.5,15.3,Gaia DR4 orbit table
+Our fit of Gaia's raw positions,12.1,10.2,14.6,73 Gaia visits
+Speeds alone (at least),12.3,10.3,18.3,17 NEID nights; minimum mass
+"Speeds + crossing times, no Gaia",12.2,10.5,16.0,NEID + 30 transits
+All together,12.8,12.0,13.7,all three

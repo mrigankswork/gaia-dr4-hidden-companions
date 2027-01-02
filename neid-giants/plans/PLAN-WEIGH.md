@@ -1,0 +1,6 @@
+# NEID weighing: rules (2 January 2027, after the first fit weigh1.csv, before the checks below)
+Data: every public NEID level-2 speed of the star (neidl2.csv), rejected spectra out, nights averaged. Offset between the time before and after the 2022 fire shutdown if both sides have 2 or more nights. Slow drift in the fit if it has 9 or more nights over 60 days or more.
+Planet at the TESS period and time, not adjusted. Extra scatter free (marginalised), so that few nights give wide errors. Round orbit; oval orbit (e < 0.8) is used only when it wins by more than 5 in ln likelihood after the prior.
+STRONG: 7 or more nights; swing above 5 errors; none or at most 1 % of shuffled sets do as well; free phase within 0.06 of the transit phase (0.1 if oval); every leave-one-out swing within 30 % of the full one; below 13 Jupiters; no sign of a second star (SB2 in Gaia or ExoFOP, RUWE, blue/red or line shape following the speed).
+SUPPORTED: same with 5-6 nights or with one of these limits missed slightly. Everything else: NOT CLAIMED, and listed.
+Controls: confirmed planets with a published swing and 6 or more NEID nights, weighed by the same code. The median ratio ours/published must be within 5 % of 1 and at least 80 % must agree within 2 errors (both errors combined). If not, the table is not published until the reason is found.

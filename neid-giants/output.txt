@@ -1,0 +1,21 @@
+[strong] TOI-5241 b: 8 nights, P 4.840 d, swing 743 (735 to 750) m/s, weight 5.91 (5.38 to 6.42) Jupiters, density 5.88 water, 1330 K, oval 0.20
+    scatter without planet 709, with planet 14 m/s; free phase off by -0.031 of an orbit; shuffled nights as good: 1 of 300; leaving out one night: 737 to 746 m/s; blue 736 +- 9, red 749 +- 7, line shape -5 +- 7 m/s
+[strong] TOI-3830 b: 9 nights, P 3.249 d, swing 84 (80 to 89) m/s, weight 0.59 (0.54 to 0.64) Jupiters, density 0.93 water, 1290 K
+    scatter without planet 63, with planet 1 m/s; free phase off by +0.005 of an orbit; shuffled nights as good: 0 of 300; leaving out one night: 82 to 86 m/s; blue 73 +- 14, red 88 +- 4, line shape 34 +- 21 m/s
+[strong] TOI-3812 b: 10 nights, P 3.885 d, swing 37 (34 to 40) m/s, weight 0.27 (0.24 to 0.30) Jupiters, density 0.27 water, 1126 K
+    scatter without planet 26, with planet 0 m/s; free phase off by +0.013 of an orbit; shuffled nights as good: 0 of 300; leaving out one night: 35 to 38 m/s; blue 27 +- 6, red 44 +- 4, line shape -1 +- 13 m/s
+[strong] TOI-6175 b: 10 nights, P 4.188 d, swing 48 (41 to 55) m/s, weight 0.38 (0.31 to 0.44) Jupiters, density 0.26 water, 1219 K
+    scatter without planet 51, with planet 14 m/s; free phase off by -0.035 of an orbit; shuffled nights as good: 3 of 300; leaving out one night: 45 to 56 m/s; blue 59 +- 11, red 40 +- 8, line shape -2 +- 7 m/s
+[strong] TOI-3875 b: 8 nights, P 6.084 d, swing 48 (39 to 56) m/s, weight 0.42 (0.34 to 0.50) Jupiters, density 0.43 water, 1167 K
+    scatter without planet 41, with planet 11 m/s; free phase off by +0.012 of an orbit; shuffled nights as good: 1 of 300; leaving out one night: 43 to 53 m/s; blue 48 +- 15, red 46 +- 8, line shape 6 +- 15 m/s
+[good] TOI-5195 b: 8 nights, P 3.152 d, swing 87 (83 to 92) m/s, weight 0.69 (0.59 to 0.78) Jupiters, density 0.60 water, 1744 K
+    scatter without planet 79, with planet 0 m/s; free phase off by +0.008 of an orbit; shuffled nights as good: 0 of 300; leaving out one night: 82 to 89 m/s; blue 71 +- 13, red 97 +- 6, line shape -23 +- 37 m/s
+[good] TOI-5461 b: 5 nights, P 7.460 d, swing 161 (149 to 173) m/s, weight 1.66 (1.47 to 1.86) Jupiters, density 1.76 water, 1481 K
+    scatter without planet 122, with planet 0 m/s; free phase off by +0.017 of an orbit; shuffled nights as good: 2 of 300; leaving out one night: 154 to 173 m/s; blue 166 +- 12, red 159 +- 10, line shape -6 +- 35 m/s
+[good] TOI-3737 b: 15 nights, P 5.561 d, swing 125 (114 to 137) m/s, weight 1.10 (0.95 to 1.26) Jupiters, density 0.54 water, 1420 K, oval 0.20
+    scatter without planet 79, with planet 7 m/s; free phase off by -0.055 of an orbit; shuffled nights as good: 0 of 300; leaving out one night: 120 to 129 m/s; blue 107 +- 20, red 146 +- 16, line shape 14 +- 158 m/s
+[open] TOI-5209 b: 14 nights, P 2.636 d, swing 186 (157 to 214) m/s, weight 1.32 (1.09 to 1.55) Jupiters, density 0.88 water, 1396 K
+    scatter without planet 152, with planet 63 m/s; free phase off by +0.017 of an orbit; shuffled nights as good: 0 of 300; leaving out one night: 169 to 207 m/s; blue 180 +- 68, red 180 +- 19, line shape -145 +- 102 m/s
+[open] TOI-4077 b: 11 nights, P 5.568 d, swing 30 (27 to 34) m/s, weight 0.21 (0.18 to 0.24) Jupiters, density 0.43 water, 883 K, oval 0.35
+    scatter without planet 21, with planet 0 m/s; free phase off by +0.055 of an orbit; shuffled nights as good: 0 of 300; leaving out one night: 26 to 33 m/s; blue 47 +- 12, red 17 +- 5, line shape -2 +- 28 m/s
+Controls: 71 planets weighed before by others: median ratio ours/published 0.962, 80 % agree within 2 errors

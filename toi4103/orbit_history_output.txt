@@ -1,0 +1,7 @@
+41 systems, 600,000 years each; middle and 68% range
+  tilt now (deg)                 23 (17.2 to 31.19)
+  least oval                     0.3603 (0.3235 to 0.3705)
+  most oval                      0.4702 (0.4452 to 0.5104)
+  most oval when started round   0.03829 (0.0325 to 0.04442)
+  years per cycle                7500 (6410 to 1.456e+04)
+  share of round starts that reach 0.4: 0.024

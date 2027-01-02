@@ -8,6 +8,18 @@ We predicted the star's velocity on 14 nights from Gaia DR4 and TESS alone, wrot
 
 This is a data release from 31 December 2026, extended on 1 and 2 January 2027. No professional astronomer has checked it yet.
 
+## A hidden companion of 13 Jupiters, shown three ways: TOI-4103
+
+A giant planet crosses this Sun-like star every 12 days on an oval orbit. Gaia's new data list a possible second orbit of 3.5 years. We show that it is there: **the star's speed, the star's position and the timing of the crossings all agree on it.** The outer companion weighs **12.8 (12.0 to 13.7) Jupiters**, the inner planet **2.44 ± 0.13**, and their orbits are truly tilted by about 21°, which is rarely known. We predicted how the crossings of 2019 and 2020 should shift, wrote it down, and then measured them: 1.24 minutes predicted, 1.23 ± 0.33 seen. The next clear shift comes in **November 2027**. [toi4103/](toi4103/)
+
+![TOI-4103: speeds of the star for both bodies, the shifted crossings, and the weight from each kind of data](toi4103/TOI-4103.png)
+
+## Eight giant planets weighed with public NEID speeds
+
+We went through the whole public archive of the NEID spectrograph and weighed eight TESS candidates that had no published weight. All eight are giant planets, from **0.27 Jupiters** (TOI-3812 b, lighter than water) to **5.9 Jupiters** (TOI-5241 b, on an oval 4.8-day orbit). The same code first weighed 71 known planets; of the 21 with a clear signal, 19 agree with the published value. [neid-giants/](neid-giants/)
+
+![Speeds of eight stars along the orbit, and the test on planets that others had weighed](neid-giants/neid-giants.png)
+
 ## The hidden orbit of a giant planet, found: TOI-941 c
 
 TESS saw something large cross the star TOI-941 only twice, seven years apart. That left 44 possible orbits. Public speeds from the HARPS telescope pick one: **50.584 days**. From the speeds alone we could tell when the planet should have crossed the star, and it matches both dates. The system has **a giant of 0.72 ± 0.04 Jupiters and an inner planet of 31 ± 4 Earths**, and we found no earlier weight for either planet. The next crossing is on **5 February 2027**, so anyone with a small telescope can test this. [toi941/](toi941/)
